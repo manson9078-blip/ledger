@@ -1,20 +1,20 @@
 {
- "date": "2026-11-27",
- "generated_at": "2026-11-27T16:16+08:00",
- "since": "2026-11-26",
- "quote_date": "1151126",
- "social_date": "2026-11-27",
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T16:02+08:00",
+ "since": "2026-11-29",
+ "quote_date": "1151127",
+ "social_date": "2026-11-30",
  "social_stale": false,
  "sources": {
-  "PTT": 108,
+  "PTT": 35,
   "Dcard": 0
  },
- "comments": 17796,
+ "comments": 7770,
  "ai": false,
  "benchmark": {
   "code": "0050",
-  "close": 92.85,
-  "pct": 2.82
+  "close": 92.4,
+  "pct": -0.48
  },
  "data_dates": {
   "revenue": "2026-10",
@@ -23,605 +23,45 @@
  },
  "picks": [
   {
-   "code": "2408",
-   "buzz": 22.0,
-   "posts": 3.6,
-   "comments": 4,
-   "push": 2,
-   "boo": 0,
-   "sentiment": 0.327,
-   "src": [
-    "PTT"
-   ],
-   "links": [],
-   "name": "南亞科",
-   "market": "上市",
-   "close": 306.0,
-   "pct": 9.87,
-   "buzz_score": 49.9,
-   "fund": {
-    "pe": 6.03,
-    "dy": 0.44,
-    "pb": 2.57,
-    "rev_ym": "2026-10",
-    "rev_yoy": 487.72943534104417,
-    "rev_mom": 3.071476051509867,
-    "eps_period": "2026Q3",
-    "eps_ytd": 49.28,
-    "eps_q": [
-     [
-      "2024Q4",
-      -0.51
-     ],
-     [
-      "2025Q1",
-      -0.63
-     ],
-     [
-      "2025Q2",
-      -1.32
-     ],
-     [
-      "2025Q3",
-      0.5
-     ],
-     [
-      "2025Q4",
-      3.58
-     ],
-     [
-      "2026Q1",
-      8.41
-     ],
-     [
-      "2026Q2",
-      14.66
-     ],
-     [
-      "2026Q3",
-      25.4
-     ]
-    ],
-    "eps_q_yoy": 999.0,
-    "gross_margin": 80.4,
-    "op_margin": 74.6,
-    "foreign": 4582,
-    "trust": 1254,
-    "dealer": -188,
-    "inst": 5648,
-    "foreign_5d": 9580,
-    "trust_5d": -452,
-    "foreign_streak": 1,
-    "trust_streak": 2,
-    "margin": 39295.0,
-    "margin_chg": -1401.0,
-    "short": 717.0,
-    "short_chg": 182.0,
-    "bias20": -10.8,
-    "ret_5d": 16.4,
-    "ret_20d": -32.2
-   },
-   "fund_score": 92.5,
-   "flow_score": 77.1,
-   "tags": [
-    "10月營收 YoY +488%",
-    "單季 EPS 倍增",
-    "本益比 6.0",
-    "外資 +4,582 張",
-    "投信 +1,254 張",
-    "融資 -1,401 張"
-   ],
-   "warnings": [],
-   "score": 75.2,
-   "signal": "看多",
-   "buy": 77,
-   "buy_label": "可考慮買進",
-   "buy_why": [
-    {
-     "pos": true,
-     "text": "基本面強"
-    },
-    {
-     "pos": true,
-     "text": "法人站在買方"
-    },
-    {
-     "pos": false,
-     "text": "跌破月線 -11%，趨勢未止穩"
-    }
-   ],
-   "rank": 1
-  },
-  {
-   "code": "6770",
-   "buzz": 192.0,
-   "posts": 2.6,
-   "comments": 179,
-   "push": 103,
-   "boo": 17,
-   "sentiment": 0.21,
-   "src": [
-    "PTT"
-   ],
-   "links": [
-    {
-     "title": "[新聞] 台股滿血復活！力積電領近1500家齊揚 指",
-     "url": "https://www.ptt.cc/bbs/Stock/M.1795663559.A.018.html",
-     "src": "PTT",
-     "nrec": "91"
-    }
-   ],
-   "name": "力積電",
-   "market": "上市",
-   "close": 51.5,
-   "pct": 7.29,
-   "buzz_score": 83.7,
-   "fund": {
-    "pe": 10.4,
-    "pb": 1.81,
-    "rev_ym": "2026-10",
-    "rev_yoy": 94.18661664949624,
-    "rev_mom": 4.731884821835799,
-    "eps_period": "2026Q3",
-    "eps_ytd": 5.42,
-    "eps_q": [
-     [
-      "2024Q4",
-      -0.37
-     ],
-     [
-      "2025Q1",
-      -0.26
-     ],
-     [
-      "2025Q2",
-      -0.8
-     ],
-     [
-      "2025Q3",
-      -0.65
-     ],
-     [
-      "2025Q4",
-      -0.15
-     ],
-     [
-      "2026Q1",
-      3.36
-     ],
-     [
-      "2026Q2",
-      0.76
-     ],
-     [
-      "2026Q3",
-      1.38
-     ]
-    ],
-    "eps_turnaround": true,
-    "gross_margin": 31.5,
-    "op_margin": 49.3,
-    "foreign": -1362,
-    "trust": 18,
-    "dealer": -301,
-    "inst": -1645,
-    "foreign_5d": 14797,
-    "trust_5d": 240,
-    "foreign_streak": 1,
-    "trust_streak": 2,
-    "margin": 102479.0,
-    "margin_chg": -433.0,
-    "short": 894.0,
-    "short_chg": 219.0,
-    "bias20": -6.8,
-    "ret_5d": 14.5,
-    "ret_20d": -24.2
-   },
-   "fund_score": 90.0,
-   "flow_score": 57.6,
-   "tags": [
-    "10月營收 YoY +94%",
-    "單季轉虧為盈",
-    "本益比 10.4",
-    "外資 -1,362 張",
-    "投信 +18 張",
-    "融資 -433 張"
-   ],
-   "warnings": [],
-   "score": 74.6,
-   "signal": "看多",
-   "buy": 76,
-   "buy_label": "可考慮買進",
-   "buy_why": [
-    {
-     "pos": true,
-     "text": "基本面強"
-    },
-    {
-     "pos": true,
-     "text": "股價離月線不遠，位階不高"
-    }
-   ],
-   "rank": 2
-  },
-  {
-   "code": "2344",
-   "buzz": 22.0,
-   "posts": 3.2,
-   "comments": 6,
-   "push": 3,
-   "boo": 0,
-   "sentiment": 0.268,
-   "src": [
-    "PTT"
-   ],
-   "links": [],
-   "name": "華邦電",
-   "market": "上市",
-   "close": 103.5,
-   "pct": 9.52,
-   "buzz_score": 49.9,
-   "fund": {
-    "pe": 6.67,
-    "dy": 0.48,
-    "pb": 2.25,
-    "rev_ym": "2026-10",
-    "rev_yoy": 256.9590857564141,
-    "rev_mom": 3.935387380801149,
-    "eps_period": "2026Q3",
-    "eps_ytd": 15.32,
-    "eps_q": [
-     [
-      "2024Q4",
-      -0.15
-     ],
-     [
-      "2025Q1",
-      -0.24
-     ],
-     [
-      "2025Q2",
-      -0.29
-     ],
-     [
-      "2025Q3",
-      0.65
-     ],
-     [
-      "2025Q4",
-      0.76
-     ],
-     [
-      "2026Q1",
-      2.25
-     ],
-     [
-      "2026Q2",
-      5.4
-     ],
-     [
-      "2026Q3",
-      7.58
-     ]
-    ],
-    "eps_q_yoy": 999.0,
-    "gross_margin": 65.5,
-    "op_margin": 47.3,
-    "foreign": 3938,
-    "trust": 3015,
-    "dealer": -165,
-    "inst": 6787,
-    "foreign_5d": 12508,
-    "trust_5d": -926,
-    "foreign_streak": 1,
-    "trust_streak": 2,
-    "margin": 74740.0,
-    "margin_chg": -1137.0,
-    "short": 2202.0,
-    "short_chg": 995.0,
-    "bias20": -12.4,
-    "ret_5d": 16.6,
-    "ret_20d": -36.8
-   },
-   "fund_score": 92.5,
-   "flow_score": 75.3,
-   "tags": [
-    "10月營收 YoY +257%",
-    "單季 EPS 倍增",
-    "本益比 6.7",
-    "外資 +3,938 張",
-    "投信 +3,015 張",
-    "融資 -1,137 張"
-   ],
-   "warnings": [],
-   "score": 74.1,
-   "signal": "看多",
-   "buy": 76,
-   "buy_label": "可考慮買進",
-   "buy_why": [
-    {
-     "pos": true,
-     "text": "基本面強"
-    },
-    {
-     "pos": true,
-     "text": "法人站在買方"
-    },
-    {
-     "pos": false,
-     "text": "跌破月線 -12%，趨勢未止穩"
-    }
-   ],
-   "rank": 3
-  },
-  {
-   "code": "2603",
-   "buzz": 58.0,
-   "posts": 3.4,
-   "comments": 41,
-   "push": 25,
-   "boo": 6,
-   "sentiment": 0.196,
-   "src": [
-    "PTT"
-   ],
-   "links": [
-    {
-     "title": "[新聞] 航海王長榮新金主曝光！00919砸254億抄",
-     "url": "https://www.ptt.cc/bbs/Stock/M.1795680031.A.C6F.html",
-     "src": "PTT",
-     "nrec": "25"
-    }
-   ],
-   "name": "長榮",
-   "market": "上市",
-   "close": 254.0,
-   "pct": 0.59,
-   "buzz_score": 64.9,
-   "fund": {
-    "pe": 6.92,
-    "dy": 6.3,
-    "pb": 0.9,
-    "rev_ym": "2026-10",
-    "rev_yoy": 96.13406373417418,
-    "rev_mom": 7.829530298628829,
-    "eps_period": "2026Q3",
-    "eps_ytd": 32.77,
-    "eps_q": [
-     [
-      "2024Q4",
-      14.19
-     ],
-     [
-      "2025Q1",
-      12.64
-     ],
-     [
-      "2025Q2",
-      5.06
-     ],
-     [
-      "2025Q3",
-      10.04
-     ],
-     [
-      "2025Q4",
-      3.94
-     ],
-     [
-      "2026Q1",
-      3.84
-     ],
-     [
-      "2026Q2",
-      7.41
-     ],
-     [
-      "2026Q3",
-      21.53
-     ]
-    ],
-    "eps_q_yoy": 114.4,
-    "gross_margin": 27.7,
-    "op_margin": 23.7,
-    "foreign": 12914,
-    "trust": -15513,
-    "dealer": 176,
-    "inst": -2423,
-    "foreign_5d": 39038,
-    "trust_5d": -37953,
-    "foreign_streak": 5,
-    "trust_streak": -2,
-    "margin": 6356.0,
-    "margin_chg": -39.0,
-    "short": 315.0,
-    "short_chg": 2.0,
-    "bias20": -2.0,
-    "ret_5d": 6.9,
-    "ret_20d": -8.3
-   },
-   "fund_score": 92.5,
-   "flow_score": 65.9,
-   "tags": [
-    "10月營收 YoY +96%",
-    "單季 EPS YoY +114%",
-    "本益比 6.9",
-    "殖利率 6.3%",
-    "外資 +12,914 張",
-    "投信 -15,513 張",
-    "外資連買 5 天",
-    "融資 -39 張"
-   ],
-   "warnings": [],
-   "score": 71.8,
-   "signal": "中性",
-   "buy": 80,
-   "buy_label": "可考慮買進",
-   "buy_why": [
-    {
-     "pos": true,
-     "text": "基本面強"
-    },
-    {
-     "pos": true,
-     "text": "股價離月線不遠，位階不高"
-    }
-   ],
-   "rank": 4
-  },
-  {
-   "code": "2317",
-   "buzz": 18.0,
-   "posts": 3.2,
-   "comments": 2,
-   "push": 1,
-   "boo": 0,
-   "sentiment": 0.336,
-   "src": [
-    "PTT"
-   ],
-   "links": [],
-   "name": "鴻海",
-   "market": "上市",
-   "close": 216.5,
-   "pct": 4.84,
-   "buzz_score": 46.9,
-   "fund": {
-    "pe": 13.1,
-    "dy": 3.31,
-    "pb": 1.54,
-    "rev_ym": "2026-10",
-    "rev_yoy": 45.730399518079835,
-    "rev_mom": 12.660294264733395,
-    "eps_period": "2026Q3",
-    "eps_ytd": 13.35,
-    "eps_q": [
-     [
-      "2024Q4",
-      3.34
-     ],
-     [
-      "2025Q1",
-      3.03
-     ],
-     [
-      "2025Q2",
-      3.19
-     ],
-     [
-      "2025Q3",
-      4.15
-     ],
-     [
-      "2025Q4",
-      3.23
-     ],
-     [
-      "2026Q1",
-      3.56
-     ],
-     [
-      "2026Q2",
-      4.27
-     ],
-     [
-      "2026Q3",
-      5.51
-     ]
-    ],
-    "eps_q_yoy": 32.8,
-    "gross_margin": 6.1,
-    "op_margin": 3.7,
-    "foreign": 8216,
-    "trust": 275,
-    "dealer": 424,
-    "inst": 8915,
-    "foreign_5d": -46334,
-    "trust_5d": 3716,
-    "foreign_streak": 1,
-    "trust_streak": 8,
-    "margin": 48360.0,
-    "margin_chg": -1140.0,
-    "short": 608.0,
-    "short_chg": 52.0,
-    "bias20": -4.0,
-    "ret_5d": 4.3,
-    "ret_20d": -10.8
-   },
-   "fund_score": 88.2,
-   "flow_score": 73.8,
-   "tags": [
-    "10月營收 YoY +46%",
-    "單季 EPS YoY +33%",
-    "本益比 13.1",
-    "外資 +8,216 張",
-    "投信 +275 張",
-    "投信連買 8 天",
-    "融資 -1,140 張"
-   ],
-   "warnings": [],
-   "score": 71.4,
-   "signal": "看多",
-   "buy": 82,
-   "buy_label": "可考慮買進",
-   "buy_why": [
-    {
-     "pos": true,
-     "text": "基本面強"
-    },
-    {
-     "pos": true,
-     "text": "法人站在買方"
-    }
-   ],
-   "rank": 5
-  },
-  {
    "code": "2330",
-   "buzz": 535.0,
-   "posts": 12.0,
-   "comments": 475,
-   "push": 262,
-   "boo": 47,
-   "sentiment": 0.088,
+   "buzz": 585.0,
+   "posts": 5.8,
+   "comments": 556,
+   "push": 225,
+   "boo": 50,
+   "sentiment": 0.102,
    "src": [
     "PTT"
    ],
    "links": [
     {
-     "title": "[情報]宏洲,宜進,光明,宜新實業皆出清台積電 賺",
-     "url": "https://www.ptt.cc/bbs/Stock/M.1795689721.A.925.html",
+     "title": "[新聞] 新加坡主權基金選前大賣台積電干擾選舉？",
+     "url": "https://www.ptt.cc/bbs/Stock/M.1796020192.A.EB5.html",
      "src": "PTT",
-     "nrec": "31"
+     "nrec": "22"
     },
     {
-     "title": "[情報] 2323 中環 買台積電140張均價:2,384.43元",
-     "url": "https://www.ptt.cc/bbs/Stock/M.1795689101.A.799.html",
+     "title": "[請益] 台積電開獎日會影響股市嗎？",
+     "url": "https://www.ptt.cc/bbs/Stock/M.1796011865.A.BCF.html",
      "src": "PTT",
-     "nrec": "23"
+     "nrec": "34"
     },
     {
-     "title": "Re: [新聞] 台積電擴大在美投資　鄭麗君：協助爭取豁",
-     "url": "https://www.ptt.cc/bbs/Stock/M.1795678161.A.EEC.html",
+     "title": "[新聞] 台積電Q3分紅開獎　碩畢工程師「免頂尖考",
+     "url": "https://www.ptt.cc/bbs/Stock/M.1796002097.A.FB1.html",
      "src": "PTT",
-     "nrec": "8"
-    },
-    {
-     "title": "[新聞] 台積電擴大在美投資　鄭麗君：協助爭取豁",
-     "url": "https://www.ptt.cc/bbs/Stock/M.1795666731.A.F6C.html",
-     "src": "PTT",
-     "nrec": "28"
+     "nrec": "爆"
     }
    ],
    "name": "台積電",
    "market": "上市",
-   "close": 2145.0,
-   "pct": -0.23,
+   "close": 2180.0,
+   "pct": 1.63,
    "buzz_score": 100.0,
    "fund": {
-    "pe": 21.83,
-    "dy": 1.03,
-    "pb": 7.95,
+    "pe": 22.19,
+    "dy": 1.01,
+    "pb": 8.08,
     "rev_ym": "2026-10",
     "rev_yoy": 59.709757600700904,
     "rev_mom": 14.658949962741477,
@@ -665,37 +105,37 @@
     "gross_margin": 66.8,
     "op_margin": 59.0,
     "foreign": -8711,
-    "trust": 983,
+    "trust": 912,
     "dealer": 592,
-    "inst": -7136,
-    "foreign_5d": -72106,
-    "trust_5d": 4331,
+    "inst": -7206,
+    "foreign_5d": -68954,
+    "trust_5d": 9092,
     "foreign_streak": -10,
-    "trust_streak": 4,
-    "margin": 29267.0,
-    "margin_chg": -38.0,
-    "short": 27.0,
-    "short_chg": -19.0,
-    "bias20": -1.5,
-    "ret_5d": 9.0,
-    "ret_20d": -8.0
+    "trust_streak": 5,
+    "margin": 28191.0,
+    "margin_chg": -1076.0,
+    "short": 42.0,
+    "short_chg": 15.0,
+    "bias20": 3.1,
+    "ret_5d": 12.3,
+    "ret_20d": -2.1
    },
    "fund_score": 87.5,
-   "flow_score": 32.8,
+   "flow_score": 34.4,
    "tags": [
     "10月營收 YoY +60%",
     "單季 EPS YoY +69%",
-    "本益比 21.8",
+    "本益比 22.2",
     "外資 -8,711 張",
-    "投信 +983 張",
-    "投信連買 4 天",
+    "投信 +912 張",
+    "投信連買 5 天",
     "外資連賣 10 天",
-    "融資 -38 張"
+    "融資 -1,076 張"
    ],
    "warnings": [],
-   "score": 67.8,
+   "score": 68.8,
    "signal": "中性",
-   "buy": 66,
+   "buy": 63,
    "buy_label": "偏多觀察",
    "buy_why": [
     {
@@ -711,7 +151,7 @@
      "text": "法人偏賣"
     }
    ],
-   "rank": 6,
+   "rank": 1,
    "profile": {
     "industry": "晶圓代工",
     "business": "全球晶圓代工龍頭，市占逾六成。提供先進與成熟製程晶圓製造，營收主力為高效能運算與手機，客戶涵蓋蘋果、輝達、超微等。",
@@ -725,209 +165,201 @@
    }
   },
   {
-   "code": "2313",
-   "buzz": 32.0,
-   "posts": 3.6,
-   "comments": 14,
-   "push": 8,
-   "boo": 1,
-   "sentiment": 0.327,
+   "code": "8299",
+   "buzz": 7,
+   "posts": 0,
+   "comments": 7,
+   "push": 4,
+   "boo": 0,
+   "sentiment": 0.514,
    "src": [
     "PTT"
    ],
    "links": [],
-   "name": "華通",
-   "market": "上市",
-   "close": 168.0,
-   "pct": 9.8,
-   "buzz_score": 55.6,
+   "name": "群聯",
+   "market": "上櫃",
+   "close": 1735.0,
+   "pct": 9.81,
+   "buzz_score": 32.6,
    "fund": {
-    "pe": 27.81,
-    "dy": 1.67,
-    "pb": 3.47,
+    "pe": 4.56,
+    "dy": 1.47,
+    "pb": 2.93,
     "rev_ym": "2026-10",
-    "rev_yoy": 24.738637062458253,
-    "rev_mom": 1.9211871821829838,
+    "rev_yoy": 346.26934411802085,
+    "rev_mom": 2.909365401933693,
     "eps_period": "2026Q3",
-    "eps_ytd": 4.31,
+    "eps_ytd": 325.49,
     "eps_q": [
      [
       "2024Q4",
-      1.39
+      11.64
      ],
      [
       "2025Q1",
-      1.1
+      5.53
      ],
      [
       "2025Q2",
-      0.7
+      3.6
      ],
      [
       "2025Q3",
-      1.81
+      10.75
      ],
      [
       "2025Q4",
-      1.9
+      22.08
      ],
      [
       "2026Q1",
-      1.26
+      68.8
      ],
      [
       "2026Q2",
-      1.24
+      118.57
      ],
      [
       "2026Q3",
-      1.8
+      138.0
      ]
     ],
-    "eps_q_yoy": -0.6,
-    "gross_margin": 19.4,
-    "op_margin": 10.8,
-    "foreign": 3505,
-    "trust": 2423,
-    "dealer": -1226,
-    "inst": 4702,
-    "foreign_5d": 9642,
-    "trust_5d": -7657,
-    "foreign_streak": 1,
-    "trust_streak": -2,
-    "margin": 26754.0,
-    "margin_chg": 268.0,
-    "short": 268.0,
-    "short_chg": 83.0,
-    "bias20": 3.5,
-    "ret_5d": 21.0,
-    "ret_20d": -8.7
+    "eps_q_yoy": 999.0,
+    "gross_margin": 62.0,
+    "op_margin": 38.0,
+    "foreign": -1180,
+    "trust": 2236,
+    "dealer": 117,
+    "inst": 1172,
+    "foreign_5d": -6435,
+    "trust_5d": 8948,
+    "foreign_streak": -5,
+    "trust_streak": 4,
+    "margin": 7344.0,
+    "margin_chg": 41.0,
+    "short": 555.0,
+    "short_chg": 302.0,
+    "bias20": 9.8,
+    "ret_5d": 19.7,
+    "ret_20d": -7.5
    },
-   "fund_score": 62.9,
-   "flow_score": 75.7,
+   "fund_score": 92.5,
+   "flow_score": 55.0,
    "tags": [
-    "10月營收 YoY +25%",
-    "單季 EPS YoY -1%",
-    "本益比 27.8",
-    "外資 +3,505 張",
-    "投信 +2,423 張",
-    "融資 +268 張"
+    "10月營收 YoY +346%",
+    "單季 EPS 倍增",
+    "本益比 4.6",
+    "外資 -1,180 張",
+    "投信 +2,236 張",
+    "投信連買 4 天",
+    "外資連賣 5 天",
+    "融資 +41 張"
    ],
    "warnings": [],
-   "score": 67.1,
+   "score": 68.1,
    "signal": "看多",
-   "buy": 59,
-   "buy_label": "中性觀望",
+   "buy": 71,
+   "buy_label": "偏多觀察",
    "buy_why": [
     {
      "pos": true,
-     "text": "法人站在買方"
-    },
-    {
-     "pos": false,
-     "text": "5 日已漲 21%"
+     "text": "基本面強"
     }
    ],
-   "rank": 7
+   "rank": 2
   },
   {
-   "code": "2323",
-   "buzz": 51.0,
-   "posts": 1.4,
-   "comments": 44,
-   "push": 24,
-   "boo": 3,
-   "sentiment": 0.031,
+   "code": "2492",
+   "buzz": 6.0,
+   "posts": 0.8,
+   "comments": 2,
+   "push": 2,
+   "boo": 0,
+   "sentiment": 0.568,
    "src": [
     "PTT"
    ],
-   "links": [
-    {
-     "title": "[情報] 2323 中環 買台積電140張均價:2,384.43元",
-     "url": "https://www.ptt.cc/bbs/Stock/M.1795689101.A.799.html",
-     "src": "PTT",
-     "nrec": "23"
-    }
-   ],
-   "name": "中環",
+   "links": [],
+   "name": "華新科",
    "market": "上市",
-   "close": 11.15,
-   "pct": 1.83,
-   "buzz_score": 62.9,
+   "close": 208.5,
+   "pct": -0.71,
+   "buzz_score": 30.5,
    "fund": {
-    "pe": 3.01,
-    "dy": 1.79,
-    "pb": 0.54,
+    "pe": 18.21,
+    "dy": 1.2,
+    "pb": 1.53,
     "rev_ym": "2026-10",
-    "rev_yoy": 32.391288295945316,
-    "rev_mom": -2.051488287919698,
+    "rev_yoy": 57.111134230197685,
+    "rev_mom": -8.56899396239166,
     "eps_period": "2026Q3",
-    "eps_ytd": 2.17,
+    "eps_ytd": 9.66,
     "eps_q": [
      [
       "2024Q4",
-      -0.65
+      1.9
      ],
      [
       "2025Q1",
-      -1.01
+      1.21
      ],
      [
       "2025Q2",
-      0.55
+      -0.44
      ],
      [
       "2025Q3",
-      0.83
+      2.18
      ],
      [
       "2025Q4",
-      1.21
+      1.79
      ],
      [
       "2026Q1",
-      -0.41
+      1.69
      ],
      [
       "2026Q2",
-      1.4
+      3.24
      ],
      [
       "2026Q3",
-      1.21
+      4.73
      ]
     ],
-    "eps_q_yoy": 45.8,
-    "gross_margin": 25.6,
-    "op_margin": 5.1,
-    "foreign": 2360,
-    "trust": 0,
-    "dealer": -109,
-    "inst": 2251,
-    "foreign_5d": -2369,
-    "trust_5d": -27,
+    "eps_q_yoy": 117.0,
+    "gross_margin": 22.8,
+    "op_margin": 13.0,
+    "foreign": -767,
+    "trust": -472,
+    "dealer": -319,
+    "inst": -1559,
+    "foreign_5d": 4825,
+    "trust_5d": -4098,
     "foreign_streak": -1,
-    "trust_streak": 1,
-    "margin": 29918.0,
-    "margin_chg": 413.0,
-    "short": 134.0,
-    "short_chg": -12.0,
-    "bias20": 2.0,
-    "ret_5d": 8.9,
-    "ret_20d": -3.5
+    "trust_streak": -1,
+    "margin": 13296.0,
+    "margin_chg": -184.0,
+    "short": 461.0,
+    "short_chg": 57.0,
+    "bias20": -7.5,
+    "ret_5d": 18.7,
+    "ret_20d": -35.7
    },
-   "fund_score": 88.6,
-   "flow_score": 56.9,
+   "fund_score": 87.5,
+   "flow_score": 50.6,
    "tags": [
-    "10月營收 YoY +32%",
-    "單季 EPS YoY +46%",
-    "本益比 3.0",
-    "外資 +2,360 張",
-    "融資 +413 張"
+    "10月營收 YoY +57%",
+    "單季 EPS YoY +117%",
+    "本益比 18.2",
+    "外資 -767 張",
+    "投信 -472 張",
+    "融資 -184 張"
    ],
    "warnings": [],
-   "score": 66.7,
-   "signal": "中性",
+   "score": 63.0,
+   "signal": "看多",
    "buy": 74,
    "buy_label": "偏多觀察",
    "buy_why": [
@@ -940,1017 +372,29 @@
      "text": "股價離月線不遠，位階不高"
     }
    ],
-   "rank": 8
-  },
-  {
-   "code": "00981A",
-   "buzz": 282.0,
-   "posts": 4.4,
-   "comments": 260,
-   "push": 164,
-   "boo": 11,
-   "sentiment": 0.149,
-   "src": [
-    "PTT"
-   ],
-   "links": [
-    {
-     "title": "[情報] 1126 違約交割 主動統一台股增長",
-     "url": "https://www.ptt.cc/bbs/Stock/M.1795688094.A.EBF.html",
-     "src": "PTT",
-     "nrec": "爆"
-    },
-    {
-     "title": "[新聞] 六檔大型ETF會跳舞 00981A本周飆漲18%",
-     "url": "https://www.ptt.cc/bbs/Stock/M.1795685080.A.BD7.html",
-     "src": "PTT",
-     "nrec": "33"
-    }
-   ],
-   "name": "主動統一台股增長",
-   "market": "上市",
-   "close": 21.89,
-   "pct": 6.62,
-   "buzz_score": 89.8,
-   "fund": {
-    "foreign": 7007,
-    "trust": 0,
-    "dealer": 44195,
-    "inst": 51202,
-    "margin": 454218.0,
-    "margin_chg": -145149.0,
-    "short": 6635.0,
-    "short_chg": 357.0
-   },
-   "fund_score": null,
-   "flow_score": 70.7,
-   "tags": [
-    "外資 +7,007 張",
-    "融資 -145,149 張"
-   ],
-   "warnings": [],
-   "score": 66.3,
-   "signal": "中性",
-   "buy": 57,
-   "buy_label": "中性觀望",
-   "buy_why": [
-    {
-     "pos": true,
-     "text": "法人站在買方"
-    }
-   ],
-   "rank": 9
-  },
-  {
-   "code": "6435",
-   "buzz": 95.0,
-   "posts": 1.0,
-   "comments": 90,
-   "push": 43,
-   "boo": 14,
-   "sentiment": 0.051,
-   "src": [
-    "PTT"
-   ],
-   "links": [
-    {
-     "title": "[新聞] 南航訂購50架波音客機 近十年最大中國訂",
-     "url": "https://www.ptt.cc/bbs/Stock/M.1795706498.A.2DA.html",
-     "src": "PTT",
-     "nrec": "26"
-    }
-   ],
-   "name": "大中",
-   "market": "上櫃",
-   "close": 168.0,
-   "pct": -2.61,
-   "buzz_score": 72.6,
-   "fund": {
-    "pe": 11.82,
-    "dy": 4.35,
-    "pb": 2.84,
-    "rev_ym": "2026-10",
-    "rev_yoy": 24.5190321790593,
-    "rev_mom": 11.242174564763744,
-    "eps_period": "2026Q3",
-    "eps_ytd": 11.24,
-    "eps_q": [
-     [
-      "2024Q4",
-      1.55
-     ],
-     [
-      "2025Q1",
-      2.37
-     ],
-     [
-      "2025Q2",
-      1.13
-     ],
-     [
-      "2025Q3",
-      2.63
-     ],
-     [
-      "2025Q4",
-      3.39
-     ],
-     [
-      "2026Q1",
-      3.67
-     ],
-     [
-      "2026Q2",
-      3.68
-     ],
-     [
-      "2026Q3",
-      3.89
-     ]
-    ],
-    "eps_q_yoy": 47.9,
-    "gross_margin": 27.2,
-    "op_margin": 15.8,
-    "foreign": -10,
-    "trust": 0,
-    "dealer": -1,
-    "inst": -12,
-    "foreign_5d": 16,
-    "trust_5d": 0,
-    "foreign_streak": -1,
-    "trust_streak": 0,
-    "margin": 684.0,
-    "margin_chg": 11.0,
-    "short": 1.0,
-    "short_chg": 0.0,
-    "bias20": -8.7,
-    "ret_5d": 13.1,
-    "ret_20d": -19.0
-   },
-   "fund_score": 86.2,
-   "flow_score": 50.0,
-   "tags": [
-    "10月營收 YoY +25%",
-    "單季 EPS YoY +48%",
-    "本益比 11.8",
-    "殖利率 4.3%",
-    "外資 -10 張",
-    "融資 +11 張"
-   ],
-   "warnings": [
-    "融資增、法人賣"
-   ],
-   "score": 65.2,
-   "signal": "中性",
-   "buy": 64,
-   "buy_label": "偏多觀察",
-   "buy_why": [
-    {
-     "pos": true,
-     "text": "基本面強"
-    },
-    {
-     "pos": true,
-     "text": "股價離月線不遠，位階不高"
-    },
-    {
-     "pos": false,
-     "text": "融資增、法人賣"
-    }
-   ],
-   "rank": 10
-  },
-  {
-   "code": "5274",
-   "buzz": 85.0,
-   "posts": 1.0,
-   "comments": 80,
-   "push": 52,
-   "boo": 3,
-   "sentiment": 0.172,
-   "src": [
-    "PTT"
-   ],
-   "links": [
-    {
-     "title": "[新聞] 股王也跌到受不了！信驊：砸94.07億元買",
-     "url": "https://www.ptt.cc/bbs/Stock/M.1795688633.A.7D8.html",
-     "src": "PTT",
-     "nrec": "51"
-    }
-   ],
-   "name": "信驊",
-   "market": "上櫃",
-   "close": 9600.0,
-   "pct": 2.35,
-   "buzz_score": 70.9,
-   "fund": {
-    "pe": 60.43,
-    "dy": 0.86,
-    "pb": 39.42,
-    "rev_ym": "2026-10",
-    "rev_yoy": 177.78351108093904,
-    "rev_mom": 24.03109160399578,
-    "eps_period": "2026Q3",
-    "eps_ytd": 126.41,
-    "eps_q": [
-     [
-      "2024Q4",
-      24.95
-     ],
-     [
-      "2025Q1",
-      23.46
-     ],
-     [
-      "2025Q2",
-      16.65
-     ],
-     [
-      "2025Q3",
-      32.12
-     ],
-     [
-      "2025Q4",
-      31.69
-     ],
-     [
-      "2026Q1",
-      37.41
-     ],
-     [
-      "2026Q2",
-      44.27
-     ],
-     [
-      "2026Q3",
-      48.13
-     ]
-    ],
-    "eps_q_yoy": 49.8,
-    "gross_margin": 70.2,
-    "op_margin": 52.9,
-    "foreign": -39,
-    "trust": 19,
-    "dealer": -6,
-    "inst": -26,
-    "foreign_5d": -3,
-    "trust_5d": -60,
-    "foreign_streak": -2,
-    "trust_streak": 3,
-    "margin": 167.0,
-    "margin_chg": 27.0,
-    "short": 2.0,
-    "short_chg": 0.0,
-    "bias20": -13.0,
-    "ret_5d": 22.1,
-    "ret_20d": -39.9
-   },
-   "fund_score": 73.7,
-   "flow_score": 48.5,
-   "tags": [
-    "10月營收 YoY +178%",
-    "單季 EPS YoY +50%",
-    "本益比 60.4",
-    "外資 -39 張",
-    "投信 +19 張",
-    "投信連買 3 天",
-    "融資 +27 張"
-   ],
-   "warnings": [
-    "本益比偏高",
-    "融資增、法人賣"
-   ],
-   "score": 63.2,
-   "signal": "中性",
-   "buy": 39,
-   "buy_label": "暫不建議",
-   "buy_why": [
-    {
-     "pos": false,
-     "text": "本益比偏高"
-    },
-    {
-     "pos": false,
-     "text": "融資增、法人賣"
-    }
-   ],
-   "rank": 11
-  },
-  {
-   "code": "8923",
-   "buzz": 88.0,
-   "posts": 6.2,
-   "comments": 57,
-   "push": 35,
-   "boo": 2,
-   "sentiment": 0.201,
-   "src": [
-    "PTT"
-   ],
-   "links": [
-    {
-     "title": "[新聞] 因應美國加強AI晶片出口管制　金融時報：",
-     "url": "https://www.ptt.cc/bbs/Stock/M.1795679816.A.C07.html",
-     "src": "PTT",
-     "nrec": "36"
-    }
-   ],
-   "name": "時報",
-   "market": "上櫃",
-   "close": 17.8,
-   "pct": -1.11,
-   "buzz_score": 71.4,
-   "fund": {
-    "pe": 22.78,
-    "dy": 5.0,
-    "pb": 1.23,
-    "rev_ym": "2026-10",
-    "rev_yoy": 16.97229248103012,
-    "rev_mom": -0.6081180090851365,
-    "eps_period": "2026Q3",
-    "eps_ytd": 0.43,
-    "eps_q": [
-     [
-      "2024Q4",
-      0.33
-     ],
-     [
-      "2025Q1",
-      0.48
-     ],
-     [
-      "2025Q2",
-      0.05
-     ],
-     [
-      "2025Q3",
-      0.06
-     ],
-     [
-      "2025Q4",
-      0.36
-     ],
-     [
-      "2026Q1",
-      0.18
-     ],
-     [
-      "2026Q2",
-      0.2
-     ],
-     [
-      "2026Q3",
-      0.05
-     ]
-    ],
-    "gross_margin": 40.1,
-    "op_margin": 0.5,
-    "margin": 433.0,
-    "margin_chg": 0.0,
-    "short": 0.0,
-    "short_chg": 0.0
-   },
-   "fund_score": 71.8,
-   "flow_score": null,
-   "tags": [
-    "10月營收 YoY +17%",
-    "本益比 22.8",
-    "殖利率 5.0%"
-   ],
-   "warnings": [],
-   "score": 62.6,
-   "signal": "看多",
-   "buy": 63,
-   "buy_label": "偏多觀察",
-   "buy_why": [],
-   "rank": 12
-  },
-  {
-   "code": "1259",
-   "buzz": 50.0,
-   "posts": 1.2,
-   "comments": 44,
-   "push": 26,
-   "boo": 3,
-   "sentiment": 0.177,
-   "src": [
-    "PTT"
-   ],
-   "links": [],
-   "name": "安心",
-   "market": "上櫃",
-   "close": 69.8,
-   "pct": -0.99,
-   "buzz_score": 62.6,
-   "fund": {
-    "pe": 17.2,
-    "dy": 1.7,
-    "pb": 0.82,
-    "rev_ym": "2026-10",
-    "rev_yoy": 4.290248208135979,
-    "rev_mom": 3.532404153155759,
-    "eps_period": "2026Q3",
-    "eps_ytd": 2.67,
-    "eps_q": [
-     [
-      "2024Q4",
-      -0.17
-     ],
-     [
-      "2025Q1",
-      0.27
-     ],
-     [
-      "2025Q2",
-      0.66
-     ],
-     [
-      "2025Q3",
-      0.1
-     ],
-     [
-      "2025Q4",
-      1.42
-     ],
-     [
-      "2026Q1",
-      0.06
-     ],
-     [
-      "2026Q2",
-      1.96
-     ],
-     [
-      "2026Q3",
-      0.66
-     ]
-    ],
-    "gross_margin": 23.4,
-    "op_margin": 0.3,
-    "foreign": 11,
-    "trust": 0,
-    "dealer": 0,
-    "inst": 11,
-    "foreign_5d": -11,
-    "trust_5d": 0,
-    "foreign_streak": 2,
-    "trust_streak": 0,
-    "margin": 20.0,
-    "margin_chg": 0.0,
-    "short": 0.0,
-    "short_chg": 0.0,
-    "bias20": 4.6,
-    "ret_5d": 7.9,
-    "ret_20d": 8.0
-   },
-   "fund_score": 65.5,
-   "flow_score": 65.0,
-   "tags": [
-    "10月營收 YoY +4%",
-    "本益比 17.2",
-    "外資 +11 張"
-   ],
-   "warnings": [],
-   "score": 62.4,
-   "signal": "中性",
-   "buy": 67,
-   "buy_label": "偏多觀察",
-   "buy_why": [
-    {
-     "pos": true,
-     "text": "股價離月線不遠，位階不高"
-    }
-   ],
-   "rank": 13
-  },
-  {
-   "code": "0050",
-   "buzz": 163.0,
-   "posts": 4.2,
-   "comments": 142,
-   "push": 89,
-   "boo": 8,
-   "sentiment": 0.178,
-   "src": [
-    "PTT"
-   ],
-   "links": [
-    {
-     "title": "[新聞] 1張「21萬元變3萬元」、不到0050的一半",
-     "url": "https://www.ptt.cc/bbs/Stock/M.1795681242.A.E84.html",
-     "src": "PTT",
-     "nrec": "56"
-    }
-   ],
-   "name": "元大台灣50",
-   "market": "上市",
-   "close": 92.85,
-   "pct": 2.82,
-   "buzz_score": 81.2,
-   "fund": {
-    "foreign": 11484,
-    "trust": 2150,
-    "dealer": -2764,
-    "inst": 10870,
-    "margin": 59009.0,
-    "margin_chg": -5100.0,
-    "short": 526.0,
-    "short_chg": 66.0
-   },
-   "fund_score": null,
-   "flow_score": 61.2,
-   "tags": [
-    "外資 +11,484 張",
-    "投信 +2,150 張",
-    "融資 -5,100 張"
-   ],
-   "warnings": [],
-   "score": 61.5,
-   "signal": "中性",
-   "buy": 59,
-   "buy_label": "中性觀望",
-   "buy_why": [],
-   "rank": 14
-  },
-  {
-   "code": "3167",
-   "buzz": 52.0,
-   "posts": 7.2,
-   "comments": 16,
-   "push": 4,
-   "boo": 0,
-   "sentiment": 0.181,
-   "src": [
-    "PTT"
-   ],
-   "links": [],
-   "name": "大量",
-   "market": "上市",
-   "close": 620.0,
-   "pct": 3.68,
-   "buzz_score": 63.2,
-   "fund": {
-    "pe": 28.56,
-    "dy": 0.63,
-    "pb": 10.3,
-    "rev_ym": "2026-10",
-    "rev_yoy": 174.90740647903988,
-    "rev_mom": 5.098768564864042,
-    "eps_period": "2026Q3",
-    "eps_ytd": 19.24,
-    "eps_q": [
-     [
-      "2024Q4",
-      0.84
-     ],
-     [
-      "2025Q1",
-      1.02
-     ],
-     [
-      "2025Q2",
-      1.99
-     ],
-     [
-      "2025Q3",
-      2.44
-     ],
-     [
-      "2025Q4",
-      2.68
-     ],
-     [
-      "2026Q1",
-      3.19
-     ],
-     [
-      "2026Q2",
-      6.1
-     ],
-     [
-      "2026Q3",
-      9.94
-     ]
-    ],
-    "eps_q_yoy": 307.4,
-    "gross_margin": 46.4,
-    "op_margin": 29.4,
-    "foreign": 518,
-    "trust": 0,
-    "dealer": -3,
-    "inst": 514,
-    "foreign_5d": -929,
-    "trust_5d": 167,
-    "foreign_streak": -3,
-    "trust_streak": 2,
-    "margin": 5665.0,
-    "margin_chg": 547.0,
-    "short": 43.0,
-    "short_chg": 2.0,
-    "bias20": -17.4,
-    "ret_5d": 15.9,
-    "ret_20d": -37.4
-   },
-   "fund_score": 81.2,
-   "flow_score": 37.2,
-   "tags": [
-    "10月營收 YoY +175%",
-    "單季 EPS YoY +307%",
-    "本益比 28.6",
-    "外資 +518 張",
-    "外資連賣 3 天",
-    "融資 +547 張"
-   ],
-   "warnings": [],
-   "score": 61.5,
-   "signal": "中性",
-   "buy": 59,
-   "buy_label": "中性觀望",
-   "buy_why": [
-    {
-     "pos": true,
-     "text": "基本面強"
-    },
-    {
-     "pos": false,
-     "text": "法人偏賣"
-    },
-    {
-     "pos": false,
-     "text": "跌破月線 -17%，趨勢未止穩"
-    }
-   ],
-   "rank": 15
-  },
-  {
-   "code": "1303",
-   "buzz": 26.0,
-   "posts": 2.8,
-   "comments": 12,
-   "push": 8,
-   "boo": 0,
-   "sentiment": 0.279,
-   "src": [
-    "PTT"
-   ],
-   "links": [],
-   "name": "南亞",
-   "market": "上市",
-   "close": 244.0,
-   "pct": 7.73,
-   "buzz_score": 52.4,
-   "fund": {
-    "pe": 22.83,
-    "dy": 0.33,
-    "pb": 3.63,
-    "rev_ym": "2026-10",
-    "rev_yoy": 64.59509485803973,
-    "rev_mom": 1.5083141733268424,
-    "eps_period": "2026Q3",
-    "eps_ytd": 10.07,
-    "eps_q": [
-     [
-      "2024Q4",
-      0.04
-     ],
-     [
-      "2025Q1",
-      0.06
-     ],
-     [
-      "2025Q2",
-      -0.52
-     ],
-     [
-      "2025Q3",
-      0.41
-     ],
-     [
-      "2025Q4",
-      0.62
-     ],
-     [
-      "2026Q1",
-      1.8
-     ],
-     [
-      "2026Q2",
-      3.37
-     ],
-     [
-      "2026Q3",
-      4.9
-     ]
-    ],
-    "eps_q_yoy": 999.0,
-    "gross_margin": 19.1,
-    "op_margin": 13.5,
-    "foreign": -375,
-    "trust": 527,
-    "dealer": -281,
-    "inst": -129,
-    "foreign_5d": -15511,
-    "trust_5d": 10061,
-    "foreign_streak": -4,
-    "trust_streak": 2,
-    "margin": 36972.0,
-    "margin_chg": 818.0,
-    "short": 1378.0,
-    "short_chg": 236.0,
-    "bias20": -7.5,
-    "ret_5d": 17.0,
-    "ret_20d": -18.6
-   },
-   "fund_score": 87.5,
-   "flow_score": 29.9,
-   "tags": [
-    "10月營收 YoY +65%",
-    "單季 EPS 倍增",
-    "本益比 22.8",
-    "外資 -375 張",
-    "投信 +527 張",
-    "外資連賣 4 天",
-    "融資 +818 張"
-   ],
-   "warnings": [
-    "散戶看多、法人賣超"
-   ],
-   "score": 61.4,
-   "signal": "看多",
-   "buy": 59,
-   "buy_label": "中性觀望",
-   "buy_why": [
-    {
-     "pos": true,
-     "text": "基本面強"
-    },
-    {
-     "pos": true,
-     "text": "股價離月線不遠，位階不高"
-    },
-    {
-     "pos": false,
-     "text": "散戶看多、法人賣超"
-    },
-    {
-     "pos": false,
-     "text": "法人偏賣"
-    }
-   ],
-   "rank": 16
-  },
-  {
-   "code": "3189",
-   "buzz": 25.0,
-   "posts": 2.4,
-   "comments": 13,
-   "push": 10,
-   "boo": 0,
-   "sentiment": 0.16,
-   "src": [
-    "PTT"
-   ],
-   "links": [],
-   "name": "景碩",
-   "market": "上市",
-   "close": 530.0,
-   "pct": 7.07,
-   "buzz_score": 51.8,
-   "fund": {
-    "pe": 57.11,
-    "dy": 0.29,
-    "pb": 5.95,
-    "rev_ym": "2026-10",
-    "rev_yoy": 49.04840634651238,
-    "rev_mom": 3.5954077721395272,
-    "eps_period": "2026Q3",
-    "eps_ytd": 8.38,
-    "eps_q": [
-     [
-      "2024Q4",
-      -0.55
-     ],
-     [
-      "2025Q1",
-      0.61
-     ],
-     [
-      "2025Q2",
-      0.74
-     ],
-     [
-      "2025Q3",
-      0.75
-     ],
-     [
-      "2025Q4",
-      1.41
-     ],
-     [
-      "2026Q1",
-      1.17
-     ],
-     [
-      "2026Q2",
-      2.57
-     ],
-     [
-      "2026Q3",
-      4.6
-     ]
-    ],
-    "eps_q_yoy": 513.3,
-    "gross_margin": 27.6,
-    "op_margin": 15.2,
-    "foreign": 2529,
-    "trust": -67,
-    "dealer": -11,
-    "inst": 2451,
-    "foreign_5d": -7512,
-    "trust_5d": -465,
-    "foreign_streak": -1,
-    "trust_streak": 2,
-    "margin": 16252.0,
-    "margin_chg": 2101.0,
-    "short": 264.0,
-    "short_chg": 45.0,
-    "bias20": -17.0,
-    "ret_5d": 12.3,
-    "ret_20d": -43.3
-   },
-   "fund_score": 73.8,
-   "flow_score": 47.7,
-   "tags": [
-    "10月營收 YoY +49%",
-    "單季 EPS YoY +513%",
-    "本益比 57.1",
-    "外資 +2,529 張",
-    "投信 -67 張",
-    "融資 +2,101 張"
-   ],
-   "warnings": [],
-   "score": 60.3,
-   "signal": "中性",
-   "buy": 59,
-   "buy_label": "中性觀望",
-   "buy_why": [
-    {
-     "pos": false,
-     "text": "跌破月線 -17%，趨勢未止穩"
-    }
-   ],
-   "rank": 17,
-   "profile": {
-    "industry": "IC載板",
-    "business": "主要生產BT與ABF載板，應用於手機、網通晶片封裝，並積極切入AI伺服器與高階運算載板市場。",
-    "themes": [
-     "AI伺服器",
-     "輝達概念股",
-     "ABF載板",
-     "玻璃基板",
-     "先進封裝"
-    ]
-   }
-  },
-  {
-   "code": "2890",
-   "buzz": 108.0,
-   "posts": 2.6,
-   "comments": 95,
-   "push": 49,
-   "boo": 5,
-   "sentiment": 0.027,
-   "src": [
-    "PTT"
-   ],
-   "links": [
-    {
-     "title": "[新聞] 投資人驚嚇！永豐金證券庫存股突「歸零",
-     "url": "https://www.ptt.cc/bbs/Stock/M.1795686764.A.872.html",
-     "src": "PTT",
-     "nrec": "43"
-    }
-   ],
-   "name": "永豐金",
-   "market": "上市",
-   "close": 35.55,
-   "pct": -2.2,
-   "buzz_score": 74.7,
-   "fund": {
-    "pe": 12.26,
-    "dy": 3.66,
-    "pb": 1.88,
-    "rev_ym": "2026-10",
-    "rev_yoy": 4.020534813952372,
-    "rev_mom": -12.521113111551736,
-    "eps_period": "2026Q3",
-    "eps_ytd": 2.49,
-    "eps_q": [
-     [
-      "2024Q4",
-      0.3
-     ],
-     [
-      "2025Q1",
-      0.57
-     ],
-     [
-      "2025Q2",
-      0.42
-     ],
-     [
-      "2025Q3",
-      0.58
-     ],
-     [
-      "2025Q4",
-      0.4
-     ],
-     [
-      "2026Q1",
-      0.76
-     ],
-     [
-      "2026Q2",
-      0.91
-     ],
-     [
-      "2026Q3",
-      0.84
-     ]
-    ],
-    "eps_q_yoy": 44.8,
-    "foreign": -43961,
-    "trust": 35386,
-    "dealer": 319,
-    "inst": -8256,
-    "foreign_5d": -112779,
-    "trust_5d": 89495,
-    "foreign_streak": -5,
-    "trust_streak": 4,
-    "margin": 4590.0,
-    "margin_chg": 485.0,
-    "short": 613.0,
-    "short_chg": -27.0,
-    "bias20": -14.1,
-    "ret_5d": -2.6,
-    "ret_20d": -24.6
-   },
-   "fund_score": 77.7,
-   "flow_score": 39.1,
-   "tags": [
-    "10月營收 YoY +4%",
-    "單季 EPS YoY +45%",
-    "本益比 12.3",
-    "外資 -43,961 張",
-    "投信 +35,386 張",
-    "投信連買 4 天",
-    "外資連賣 5 天",
-    "融資 +485 張"
-   ],
-   "warnings": [],
-   "score": 60.2,
-   "signal": "中性",
-   "buy": 57,
-   "buy_label": "中性觀望",
-   "buy_why": [
-    {
-     "pos": true,
-     "text": "基本面強"
-    },
-    {
-     "pos": false,
-     "text": "法人偏賣"
-    },
-    {
-     "pos": false,
-     "text": "跌破月線 -14%，趨勢未止穩"
-    }
-   ],
-   "rank": 18
+   "rank": 3
   },
   {
    "code": "3037",
-   "buzz": 21.0,
-   "posts": 3.6,
-   "comments": 3,
-   "push": 2,
+   "buzz": 9.0,
+   "posts": 0.8,
+   "comments": 5,
+   "push": 3,
    "boo": 0,
-   "sentiment": 0.169,
+   "sentiment": 0.608,
    "src": [
     "PTT"
    ],
    "links": [],
    "name": "欣興",
    "market": "上市",
-   "close": 643.0,
-   "pct": 9.91,
-   "buzz_score": 49.2,
+   "close": 646.0,
+   "pct": 0.47,
+   "buzz_score": 36.1,
    "fund": {
-    "pe": 33.28,
+    "pe": 33.44,
     "dy": 0.31,
-    "pb": 5.94,
+    "pb": 5.97,
     "rev_ym": "2026-10",
     "rev_yoy": 67.61651572185568,
     "rev_mom": 1.7983688422282105,
@@ -1997,31 +441,34 @@
     "trust": 859,
     "dealer": -42,
     "inst": -1778,
-    "foreign_5d": -1785,
-    "trust_5d": 896,
-    "foreign_streak": -1,
-    "trust_streak": 2,
-    "margin": 34058.0,
-    "margin_chg": 949.0,
-    "short": 428.0,
-    "short_chg": 359.0,
-    "bias20": -11.0,
-    "ret_5d": 20.3,
-    "ret_20d": -34.7
+    "foreign_5d": -4524,
+    "trust_5d": 19,
+    "foreign_streak": -2,
+    "trust_streak": 3,
+    "margin": 34699.0,
+    "margin_chg": 641.0,
+    "short": 471.0,
+    "short_chg": 43.0,
+    "bias20": -0.3,
+    "ret_5d": 27.2,
+    "ret_20d": -28.8
    },
    "fund_score": 81.2,
-   "flow_score": 33.6,
+   "flow_score": 48.7,
    "tags": [
     "10月營收 YoY +68%",
     "單季 EPS YoY +342%",
-    "本益比 33.3",
+    "本益比 33.4",
     "外資 -2,595 張",
     "投信 +859 張",
-    "融資 +949 張"
+    "投信連買 3 天",
+    "融資 +641 張"
    ],
-   "warnings": [],
-   "score": 59.3,
-   "signal": "中性",
+   "warnings": [
+    "散戶看多、法人賣超"
+   ],
+   "score": 62.5,
+   "signal": "看多",
    "buy": 50,
    "buy_label": "中性觀望",
    "buy_why": [
@@ -2031,36 +478,1302 @@
     },
     {
      "pos": false,
-     "text": "法人偏賣"
+     "text": "散戶看多、法人賣超"
     },
     {
      "pos": false,
-     "text": "跌破月線 -11%，趨勢未止穩"
+     "text": "5 日已漲 27%"
     }
    ],
-   "rank": 19
+   "rank": 4
+  },
+  {
+   "code": "2313",
+   "buzz": 7.0,
+   "posts": 0.8,
+   "comments": 3,
+   "push": 3,
+   "boo": 0,
+   "sentiment": 0.389,
+   "src": [
+    "PTT"
+   ],
+   "links": [],
+   "name": "華通",
+   "market": "上市",
+   "close": 184.5,
+   "pct": 9.82,
+   "buzz_score": 32.6,
+   "fund": {
+    "pe": 30.55,
+    "dy": 1.52,
+    "pb": 3.81,
+    "rev_ym": "2026-10",
+    "rev_yoy": 24.738637062458253,
+    "rev_mom": 1.9211871821829838,
+    "eps_period": "2026Q3",
+    "eps_ytd": 4.31,
+    "eps_q": [
+     [
+      "2024Q4",
+      1.39
+     ],
+     [
+      "2025Q1",
+      1.1
+     ],
+     [
+      "2025Q2",
+      0.7
+     ],
+     [
+      "2025Q3",
+      1.81
+     ],
+     [
+      "2025Q4",
+      1.9
+     ],
+     [
+      "2026Q1",
+      1.26
+     ],
+     [
+      "2026Q2",
+      1.24
+     ],
+     [
+      "2026Q3",
+      1.8
+     ]
+    ],
+    "eps_q_yoy": -0.6,
+    "gross_margin": 19.4,
+    "op_margin": 10.8,
+    "foreign": 3505,
+    "trust": 2423,
+    "dealer": -1226,
+    "inst": 4702,
+    "foreign_5d": 13634,
+    "trust_5d": -5236,
+    "foreign_streak": 2,
+    "trust_streak": 1,
+    "margin": 27525.0,
+    "margin_chg": 771.0,
+    "short": 2892.0,
+    "short_chg": 2624.0,
+    "bias20": 13.7,
+    "ret_5d": 31.1,
+    "ret_20d": -1.2
+   },
+   "fund_score": 62.9,
+   "flow_score": 72.1,
+   "tags": [
+    "10月營收 YoY +25%",
+    "單季 EPS YoY -1%",
+    "本益比 30.6",
+    "外資 +3,505 張",
+    "投信 +2,423 張",
+    "融資 +771 張"
+   ],
+   "warnings": [],
+   "score": 62.3,
+   "signal": "看多",
+   "buy": 59,
+   "buy_label": "中性觀望",
+   "buy_why": [
+    {
+     "pos": true,
+     "text": "法人站在買方"
+    },
+    {
+     "pos": false,
+     "text": "5 日已漲 31%"
+    }
+   ],
+   "rank": 5
+  },
+  {
+   "code": "2376",
+   "buzz": 177.0,
+   "posts": 1.4,
+   "comments": 170,
+   "push": 105,
+   "boo": 3,
+   "sentiment": 0.133,
+   "src": [
+    "PTT"
+   ],
+   "links": [
+    {
+     "title": "[新聞] 外媒追查GB300流入中國 技嘉正式回應了",
+     "url": "https://www.ptt.cc/bbs/Stock/M.1795960875.A.54F.html",
+     "src": "PTT",
+     "nrec": "爆"
+    }
+   ],
+   "name": "技嘉",
+   "market": "上市",
+   "close": 273.5,
+   "pct": 0.0,
+   "buzz_score": 81.3,
+   "fund": {
+    "pe": 7.83,
+    "dy": 4.39,
+    "pb": 2.48,
+    "rev_ym": "2026-10",
+    "rev_yoy": 136.72416140195128,
+    "rev_mom": 6.239028609838752,
+    "eps_period": "2026Q3",
+    "eps_ytd": 30.52,
+    "eps_q": [
+     [
+      "2024Q4",
+      4.31
+     ],
+     [
+      "2025Q1",
+      4.65
+     ],
+     [
+      "2025Q2",
+      4.55
+     ],
+     [
+      "2025Q3",
+      4.56
+     ],
+     [
+      "2025Q4",
+      4.43
+     ],
+     [
+      "2026Q1",
+      7.86
+     ],
+     [
+      "2026Q2",
+      9.86
+     ],
+     [
+      "2026Q3",
+      12.8
+     ]
+    ],
+    "eps_q_yoy": 180.7,
+    "gross_margin": 11.9,
+    "op_margin": 7.0,
+    "foreign": -317,
+    "trust": -233,
+    "dealer": -85,
+    "inst": -635,
+    "foreign_5d": -551,
+    "trust_5d": -2492,
+    "foreign_streak": -1,
+    "trust_streak": -8,
+    "margin": 5863.0,
+    "margin_chg": 74.0,
+    "bias20": -5.1,
+    "ret_5d": 6.9,
+    "ret_20d": -20.3
+   },
+   "fund_score": 92.5,
+   "flow_score": 17.5,
+   "tags": [
+    "10月營收 YoY +137%",
+    "單季 EPS YoY +181%",
+    "本益比 7.8",
+    "殖利率 4.4%",
+    "外資 -317 張",
+    "投信 -233 張",
+    "投信連賣 8 天",
+    "融資 +74 張"
+   ],
+   "warnings": [],
+   "score": 62.2,
+   "signal": "中性",
+   "buy": 62,
+   "buy_label": "偏多觀察",
+   "buy_why": [
+    {
+     "pos": true,
+     "text": "基本面強"
+    },
+    {
+     "pos": true,
+     "text": "股價離月線不遠，位階不高"
+    },
+    {
+     "pos": false,
+     "text": "法人偏賣"
+    }
+   ],
+   "rank": 6
+  },
+  {
+   "code": "3167",
+   "buzz": 27.0,
+   "posts": 2.4,
+   "comments": 15,
+   "push": 7,
+   "boo": 1,
+   "sentiment": 0.32,
+   "src": [
+    "PTT"
+   ],
+   "links": [],
+   "name": "大量",
+   "market": "上市",
+   "close": 590.0,
+   "pct": -4.84,
+   "buzz_score": 52.3,
+   "fund": {
+    "pe": 27.18,
+    "dy": 0.66,
+    "pb": 9.8,
+    "rev_ym": "2026-10",
+    "rev_yoy": 174.90740647903988,
+    "rev_mom": 5.098768564864042,
+    "eps_period": "2026Q3",
+    "eps_ytd": 19.24,
+    "eps_q": [
+     [
+      "2024Q4",
+      0.84
+     ],
+     [
+      "2025Q1",
+      1.02
+     ],
+     [
+      "2025Q2",
+      1.99
+     ],
+     [
+      "2025Q3",
+      2.44
+     ],
+     [
+      "2025Q4",
+      2.68
+     ],
+     [
+      "2026Q1",
+      3.19
+     ],
+     [
+      "2026Q2",
+      6.1
+     ],
+     [
+      "2026Q3",
+      9.94
+     ]
+    ],
+    "eps_q_yoy": 307.4,
+    "gross_margin": 46.4,
+    "op_margin": 29.4,
+    "foreign": 518,
+    "trust": 0,
+    "dealer": -3,
+    "inst": 514,
+    "foreign_5d": -1705,
+    "trust_5d": -142,
+    "foreign_streak": 1,
+    "trust_streak": 0,
+    "margin": 5537.0,
+    "margin_chg": -128.0,
+    "short": 48.0,
+    "short_chg": 5.0,
+    "bias20": -8.1,
+    "ret_5d": 15.2,
+    "ret_20d": -29.4
+   },
+   "fund_score": 81.2,
+   "flow_score": 51.0,
+   "tags": [
+    "10月營收 YoY +175%",
+    "單季 EPS YoY +307%",
+    "本益比 27.2",
+    "外資 +518 張",
+    "融資 -128 張"
+   ],
+   "warnings": [],
+   "score": 62.1,
+   "signal": "看多",
+   "buy": 71,
+   "buy_label": "偏多觀察",
+   "buy_why": [
+    {
+     "pos": true,
+     "text": "基本面強"
+    },
+    {
+     "pos": true,
+     "text": "股價離月線不遠，位階不高"
+    }
+   ],
+   "rank": 7
+  },
+  {
+   "code": "6442",
+   "buzz": 7.0,
+   "posts": 1.2,
+   "comments": 1,
+   "push": 0,
+   "boo": 0,
+   "sentiment": 0.261,
+   "src": [
+    "PTT"
+   ],
+   "links": [],
+   "name": "光聖",
+   "market": "上市",
+   "close": 946.0,
+   "pct": -3.47,
+   "buzz_score": 32.6,
+   "fund": {
+    "pe": 22.03,
+    "dy": 1.19,
+    "pb": 5.01,
+    "rev_ym": "2026-10",
+    "rev_yoy": 82.5612764946874,
+    "rev_mom": -10.862458603287285,
+    "eps_period": "2026Q3",
+    "eps_ytd": 34.9,
+    "eps_q": [
+     [
+      "2024Q4",
+      5.78
+     ],
+     [
+      "2025Q1",
+      4.26
+     ],
+     [
+      "2025Q2",
+      2.6
+     ],
+     [
+      "2025Q3",
+      7.03
+     ],
+     [
+      "2025Q4",
+      9.59
+     ],
+     [
+      "2026Q1",
+      7.82
+     ],
+     [
+      "2026Q2",
+      11.21
+     ],
+     [
+      "2026Q3",
+      15.69
+     ]
+    ],
+    "eps_q_yoy": 123.2,
+    "gross_margin": 59.4,
+    "op_margin": 30.9,
+    "foreign": -23,
+    "trust": 4,
+    "dealer": -5,
+    "inst": -24,
+    "foreign_5d": 263,
+    "trust_5d": 193,
+    "foreign_streak": -1,
+    "trust_streak": 1,
+    "margin": 2976.0,
+    "margin_chg": 17.0,
+    "short": 6.0,
+    "short_chg": 1.0,
+    "bias20": 0.6,
+    "ret_5d": 16.9,
+    "ret_20d": -17.8
+   },
+   "fund_score": 87.5,
+   "flow_score": 58.3,
+   "tags": [
+    "10月營收 YoY +83%",
+    "單季 EPS YoY +123%",
+    "本益比 22.0",
+    "外資 -23 張",
+    "投信 +4 張",
+    "融資 +17 張"
+   ],
+   "warnings": [],
+   "score": 61.6,
+   "signal": "看多",
+   "buy": 76,
+   "buy_label": "可考慮買進",
+   "buy_why": [
+    {
+     "pos": true,
+     "text": "基本面強"
+    },
+    {
+     "pos": true,
+     "text": "股價離月線不遠，位階不高"
+    }
+   ],
+   "rank": 8
+  },
+  {
+   "code": "1303",
+   "buzz": 12.0,
+   "posts": 1.2,
+   "comments": 6,
+   "push": 5,
+   "boo": 0,
+   "sentiment": 0.406,
+   "src": [
+    "PTT"
+   ],
+   "links": [],
+   "name": "南亞",
+   "market": "上市",
+   "close": 241.0,
+   "pct": -1.23,
+   "buzz_score": 40.2,
+   "fund": {
+    "pe": 22.54,
+    "dy": 0.33,
+    "pb": 3.59,
+    "rev_ym": "2026-10",
+    "rev_yoy": 64.59509485803973,
+    "rev_mom": 1.5083141733268424,
+    "eps_period": "2026Q3",
+    "eps_ytd": 10.07,
+    "eps_q": [
+     [
+      "2024Q4",
+      0.04
+     ],
+     [
+      "2025Q1",
+      0.06
+     ],
+     [
+      "2025Q2",
+      -0.52
+     ],
+     [
+      "2025Q3",
+      0.41
+     ],
+     [
+      "2025Q4",
+      0.62
+     ],
+     [
+      "2026Q1",
+      1.8
+     ],
+     [
+      "2026Q2",
+      3.37
+     ],
+     [
+      "2026Q3",
+      4.9
+     ]
+    ],
+    "eps_q_yoy": 999.0,
+    "gross_margin": 19.1,
+    "op_margin": 13.5,
+    "foreign": -375,
+    "trust": 527,
+    "dealer": -281,
+    "inst": -129,
+    "foreign_5d": -19780,
+    "trust_5d": 11736,
+    "foreign_streak": -5,
+    "trust_streak": 3,
+    "margin": 36035.0,
+    "margin_chg": -937.0,
+    "short": 1371.0,
+    "short_chg": -7.0,
+    "bias20": 0.2,
+    "ret_5d": 14.3,
+    "ret_20d": -14.0
+   },
+   "fund_score": 87.5,
+   "flow_score": 39.9,
+   "tags": [
+    "10月營收 YoY +65%",
+    "單季 EPS 倍增",
+    "本益比 22.5",
+    "外資 -375 張",
+    "投信 +527 張",
+    "投信連買 3 天",
+    "外資連賣 5 天",
+    "融資 -937 張"
+   ],
+   "warnings": [
+    "散戶看多、法人賣超"
+   ],
+   "score": 60.5,
+   "signal": "看多",
+   "buy": 63,
+   "buy_label": "偏多觀察",
+   "buy_why": [
+    {
+     "pos": true,
+     "text": "基本面強"
+    },
+    {
+     "pos": true,
+     "text": "股價離月線不遠，位階不高"
+    },
+    {
+     "pos": false,
+     "text": "散戶看多、法人賣超"
+    },
+    {
+     "pos": false,
+     "text": "法人偏賣"
+    }
+   ],
+   "rank": 9
+  },
+  {
+   "code": "2615",
+   "buzz": 11,
+   "posts": 0,
+   "comments": 11,
+   "push": 7,
+   "boo": 1,
+   "sentiment": 0.073,
+   "src": [
+    "PTT"
+   ],
+   "links": [],
+   "name": "萬海",
+   "market": "上市",
+   "close": 99.0,
+   "pct": -1.0,
+   "buzz_score": 39.0,
+   "fund": {
+    "pe": 5.45,
+    "dy": 3.03,
+    "pb": 0.9,
+    "rev_ym": "2026-10",
+    "rev_yoy": 124.36480644917681,
+    "rev_mom": 7.649168276053491,
+    "eps_period": "2026Q3",
+    "eps_ytd": 14.61,
+    "eps_q": [
+     [
+      "2024Q4",
+      4.55
+     ],
+     [
+      "2025Q1",
+      3.11
+     ],
+     [
+      "2025Q2",
+      0.38
+     ],
+     [
+      "2025Q3",
+      4.15
+     ],
+     [
+      "2025Q4",
+      3.57
+     ],
+     [
+      "2026Q1",
+      2.73
+     ],
+     [
+      "2026Q2",
+      4.11
+     ],
+     [
+      "2026Q3",
+      7.77
+     ]
+    ],
+    "eps_q_yoy": 87.2,
+    "gross_margin": 36.0,
+    "op_margin": 31.8,
+    "foreign": 249,
+    "trust": -289,
+    "dealer": 220,
+    "inst": 180,
+    "foreign_5d": -333,
+    "trust_5d": -2068,
+    "foreign_streak": 1,
+    "trust_streak": -1,
+    "margin": 9289.0,
+    "margin_chg": -259.0,
+    "short": 587.0,
+    "short_chg": -10.0,
+    "bias20": -8.1,
+    "ret_5d": 0.9,
+    "ret_20d": -18.8
+   },
+   "fund_score": 92.5,
+   "flow_score": 42.8,
+   "tags": [
+    "10月營收 YoY +124%",
+    "單季 EPS YoY +87%",
+    "本益比 5.5",
+    "外資 +249 張",
+    "投信 -289 張",
+    "融資 -259 張"
+   ],
+   "warnings": [],
+   "score": 59.2,
+   "signal": "中性",
+   "buy": 71,
+   "buy_label": "偏多觀察",
+   "buy_why": [
+    {
+     "pos": true,
+     "text": "基本面強"
+    },
+    {
+     "pos": true,
+     "text": "股價離月線不遠，位階不高"
+    }
+   ],
+   "rank": 10
+  },
+  {
+   "code": "2002",
+   "buzz": 8,
+   "posts": 0,
+   "comments": 8,
+   "push": 3,
+   "boo": 1,
+   "sentiment": 0.325,
+   "src": [
+    "PTT"
+   ],
+   "links": [],
+   "name": "中鋼",
+   "market": "上市",
+   "close": 17.25,
+   "pct": -0.58,
+   "buzz_score": 34.5,
+   "fund": {
+    "pe": 431.25,
+    "dy": 0.87,
+    "pb": 0.87,
+    "rev_ym": "2026-10",
+    "rev_yoy": 30.980841072725287,
+    "rev_mom": 3.351131222828746,
+    "eps_period": "2026Q3",
+    "eps_ytd": 0.05,
+    "eps_q": [
+     [
+      "2024Q4",
+      0.01
+     ],
+     [
+      "2025Q1",
+      0.02
+     ],
+     [
+      "2025Q2",
+      -0.12
+     ],
+     [
+      "2025Q3",
+      -0.16
+     ],
+     [
+      "2025Q4",
+      -0.02
+     ],
+     [
+      "2026Q1",
+      -0.16
+     ],
+     [
+      "2026Q2",
+      0.14
+     ],
+     [
+      "2026Q3",
+      0.07
+     ]
+    ],
+    "eps_turnaround": true,
+    "gross_margin": 5.7,
+    "op_margin": 1.8,
+    "foreign": 4728,
+    "trust": 44,
+    "dealer": 1070,
+    "inst": 5842,
+    "foreign_5d": -8498,
+    "trust_5d": -3064,
+    "foreign_streak": 2,
+    "trust_streak": 1,
+    "margin": 36276.0,
+    "margin_chg": -2693.0,
+    "short": 926.0,
+    "short_chg": -27.0,
+    "bias20": 1.9,
+    "ret_5d": 9.5,
+    "ret_20d": -4.9
+   },
+   "fund_score": 67.9,
+   "flow_score": 65.0,
+   "tags": [
+    "10月營收 YoY +31%",
+    "單季轉虧為盈",
+    "本益比 431.2",
+    "外資 +4,728 張",
+    "投信 +44 張",
+    "融資 -2,693 張"
+   ],
+   "warnings": [
+    "本益比偏高"
+   ],
+   "score": 59.1,
+   "signal": "看多",
+   "buy": 64,
+   "buy_label": "偏多觀察",
+   "buy_why": [
+    {
+     "pos": true,
+     "text": "股價離月線不遠，位階不高"
+    },
+    {
+     "pos": false,
+     "text": "本益比偏高"
+    }
+   ],
+   "rank": 11
+  },
+  {
+   "code": "0050",
+   "buzz": 33.0,
+   "posts": 0.8,
+   "comments": 29,
+   "push": 10,
+   "boo": 0,
+   "sentiment": 0.185,
+   "src": [
+    "PTT"
+   ],
+   "links": [],
+   "name": "元大台灣50",
+   "market": "上市",
+   "close": 92.4,
+   "pct": -0.48,
+   "buzz_score": 55.3,
+   "fund": {
+    "foreign": 11484,
+    "trust": 2150,
+    "dealer": -2764,
+    "inst": 10870,
+    "margin": 57281.0,
+    "margin_chg": -1728.0,
+    "short": 485.0,
+    "short_chg": -41.0
+   },
+   "fund_score": null,
+   "flow_score": 74.4,
+   "tags": [
+    "外資 +11,484 張",
+    "投信 +2,150 張",
+    "融資 -1,728 張"
+   ],
+   "warnings": [],
+   "score": 58.9,
+   "signal": "中性",
+   "buy": 64,
+   "buy_label": "偏多觀察",
+   "buy_why": [
+    {
+     "pos": true,
+     "text": "法人站在買方"
+    }
+   ],
+   "rank": 12
+  },
+  {
+   "code": "8046",
+   "buzz": 10.0,
+   "posts": 0.8,
+   "comments": 6,
+   "push": 6,
+   "boo": 0,
+   "sentiment": 0.44,
+   "src": [
+    "PTT"
+   ],
+   "links": [],
+   "name": "南電",
+   "market": "上市",
+   "close": 713.0,
+   "pct": -2.46,
+   "buzz_score": 37.6,
+   "fund": {
+    "pe": 57.09,
+    "dy": 0.28,
+    "pb": 8.72,
+    "rev_ym": "2026-10",
+    "rev_yoy": 69.67407659622229,
+    "rev_mom": 12.585860329090682,
+    "eps_period": "2026Q3",
+    "eps_ytd": 10.63,
+    "eps_q": [
+     [
+      "2024Q4",
+      0.28
+     ],
+     [
+      "2025Q1",
+      0.32
+     ],
+     [
+      "2025Q2",
+      -0.29
+     ],
+     [
+      "2025Q3",
+      1.12
+     ],
+     [
+      "2025Q4",
+      1.86
+     ],
+     [
+      "2026Q1",
+      2.03
+     ],
+     [
+      "2026Q2",
+      3.5
+     ],
+     [
+      "2026Q3",
+      5.1
+     ]
+    ],
+    "eps_q_yoy": 355.4,
+    "gross_margin": 24.1,
+    "op_margin": 20.8,
+    "foreign": 2148,
+    "trust": -3463,
+    "dealer": -52,
+    "inst": -1367,
+    "foreign_5d": 6274,
+    "trust_5d": -7018,
+    "foreign_streak": 3,
+    "trust_streak": -10,
+    "margin": 6160.0,
+    "margin_chg": 918.0,
+    "short": 47.0,
+    "short_chg": -56.0,
+    "bias20": -12.1,
+    "ret_5d": 11.5,
+    "ret_20d": -37.0
+   },
+   "fund_score": 73.8,
+   "flow_score": 46.1,
+   "tags": [
+    "10月營收 YoY +70%",
+    "單季 EPS YoY +355%",
+    "本益比 57.1",
+    "外資 +2,148 張",
+    "投信 -3,463 張",
+    "投信連賣 10 天",
+    "外資連買 3 天",
+    "融資 +918 張"
+   ],
+   "warnings": [],
+   "score": 57.5,
+   "signal": "看多",
+   "buy": 61,
+   "buy_label": "偏多觀察",
+   "buy_why": [
+    {
+     "pos": false,
+     "text": "跌破月線 -12%，趨勢未止穩"
+    }
+   ],
+   "rank": 13
+  },
+  {
+   "code": "2345",
+   "buzz": 10.0,
+   "posts": 0.8,
+   "comments": 6,
+   "push": 4,
+   "boo": 0,
+   "sentiment": 0.214,
+   "src": [
+    "PTT"
+   ],
+   "links": [],
+   "name": "智邦",
+   "market": "上市",
+   "close": 1555.0,
+   "pct": -4.01,
+   "buzz_score": 37.6,
+   "fund": {
+    "pe": 21.29,
+    "dy": 0.96,
+    "pb": 10.6,
+    "rev_ym": "2026-10",
+    "rev_yoy": 91.15506140307477,
+    "rev_mom": 10.555095995743612,
+    "eps_period": "2026Q3",
+    "eps_ytd": 58.09,
+    "eps_q": [
+     [
+      "2024Q4",
+      8.1
+     ],
+     [
+      "2025Q1",
+      9.17
+     ],
+     [
+      "2025Q2",
+      9.01
+     ],
+     [
+      "2025Q3",
+      14.0
+     ],
+     [
+      "2025Q4",
+      14.95
+     ],
+     [
+      "2026Q1",
+      14.92
+     ],
+     [
+      "2026Q2",
+      19.78
+     ],
+     [
+      "2026Q3",
+      23.39
+     ]
+    ],
+    "eps_q_yoy": 67.1,
+    "gross_margin": 18.8,
+    "op_margin": 14.1,
+    "foreign": -943,
+    "trust": 849,
+    "dealer": 71,
+    "inst": -23,
+    "foreign_5d": -4517,
+    "trust_5d": 3641,
+    "foreign_streak": -9,
+    "trust_streak": 3,
+    "margin": 2811.0,
+    "margin_chg": -10.0,
+    "short": 6.0,
+    "short_chg": -8.0,
+    "bias20": 11.6,
+    "ret_5d": 20.0,
+    "ret_20d": 0.3
+   },
+   "fund_score": 87.5,
+   "flow_score": 39.7,
+   "tags": [
+    "10月營收 YoY +91%",
+    "單季 EPS YoY +67%",
+    "本益比 21.3",
+    "外資 -943 張",
+    "投信 +849 張",
+    "投信連買 3 天",
+    "外資連賣 9 天",
+    "融資 -10 張"
+   ],
+   "warnings": [
+    "散戶看多、法人賣超"
+   ],
+   "score": 57.3,
+   "signal": "看多",
+   "buy": 55,
+   "buy_label": "中性觀望",
+   "buy_why": [
+    {
+     "pos": true,
+     "text": "基本面強"
+    },
+    {
+     "pos": false,
+     "text": "散戶看多、法人賣超"
+    },
+    {
+     "pos": false,
+     "text": "法人偏賣"
+    }
+   ],
+   "rank": 14
+  },
+  {
+   "code": "3081",
+   "buzz": 6.0,
+   "posts": 0.4,
+   "comments": 4,
+   "push": 2,
+   "boo": 0,
+   "sentiment": -0.077,
+   "src": [
+    "PTT"
+   ],
+   "links": [],
+   "name": "聯亞",
+   "market": "上櫃",
+   "close": 1530.0,
+   "pct": 9.68,
+   "buzz_score": 30.5,
+   "fund": {
+    "pe": 88.97,
+    "dy": 0.29,
+    "pb": 24.08,
+    "rev_ym": "2026-10",
+    "rev_yoy": 182.96447768750093,
+    "rev_mom": 5.480562154481472,
+    "eps_period": "2026Q3",
+    "eps_ytd": 13.88,
+    "eps_q": [
+     [
+      "2024Q4",
+      0.09
+     ],
+     [
+      "2025Q1",
+      0.46
+     ],
+     [
+      "2025Q2",
+      1.05
+     ],
+     [
+      "2025Q3",
+      1.08
+     ],
+     [
+      "2025Q4",
+      2.07
+     ],
+     [
+      "2026Q1",
+      3.44
+     ],
+     [
+      "2026Q2",
+      4.62
+     ],
+     [
+      "2026Q3",
+      6.12
+     ]
+    ],
+    "eps_q_yoy": 466.7,
+    "gross_margin": 57.3,
+    "op_margin": 46.6,
+    "foreign": 160,
+    "trust": -26,
+    "dealer": -9,
+    "inst": 125,
+    "foreign_5d": 55,
+    "trust_5d": -343,
+    "foreign_streak": 3,
+    "trust_streak": -10,
+    "margin": 4420.0,
+    "margin_chg": 49.0,
+    "short": 139.0,
+    "short_chg": -39.0,
+    "bias20": -13.4,
+    "ret_5d": 10.1,
+    "ret_20d": -36.6
+   },
+   "fund_score": 73.8,
+   "flow_score": 56.9,
+   "tags": [
+    "10月營收 YoY +183%",
+    "單季 EPS YoY +467%",
+    "本益比 89.0",
+    "外資 +160 張",
+    "投信 -26 張",
+    "投信連賣 10 天",
+    "外資連買 3 天",
+    "融資 +49 張"
+   ],
+   "warnings": [
+    "本益比偏高"
+   ],
+   "score": 56.6,
+   "signal": "中性",
+   "buy": 54,
+   "buy_label": "中性觀望",
+   "buy_why": [
+    {
+     "pos": false,
+     "text": "本益比偏高"
+    },
+    {
+     "pos": false,
+     "text": "跌破月線 -13%，趨勢未止穩"
+    }
+   ],
+   "rank": 15
+  },
+  {
+   "code": "2383",
+   "buzz": 9.0,
+   "posts": 0.8,
+   "comments": 5,
+   "push": 1,
+   "boo": 1,
+   "sentiment": 0.297,
+   "src": [
+    "PTT"
+   ],
+   "links": [],
+   "name": "台光電",
+   "market": "上市",
+   "close": 3605.0,
+   "pct": -1.5,
+   "buzz_score": 36.1,
+   "fund": {
+    "pe": 38.62,
+    "dy": 0.69,
+    "pb": 17.58,
+    "rev_ym": "2026-10",
+    "rev_yoy": 203.07515404377685,
+    "rev_mom": 13.656402518457215,
+    "eps_period": "2026Q3",
+    "eps_ytd": 82.92,
+    "eps_q": [
+     [
+      "2024Q4",
+      7.67
+     ],
+     [
+      "2025Q1",
+      10.01
+     ],
+     [
+      "2025Q2",
+      10.02
+     ],
+     [
+      "2025Q3",
+      11.19
+     ],
+     [
+      "2025Q4",
+      10.44
+     ],
+     [
+      "2026Q1",
+      14.9
+     ],
+     [
+      "2026Q2",
+      27.55
+     ],
+     [
+      "2026Q3",
+      40.47
+     ]
+    ],
+    "eps_q_yoy": 261.7,
+    "gross_margin": 34.5,
+    "op_margin": 27.3,
+    "foreign": -138,
+    "trust": 106,
+    "dealer": 0,
+    "inst": -33,
+    "foreign_5d": -5022,
+    "trust_5d": 2487,
+    "foreign_streak": -5,
+    "trust_streak": 3,
+    "margin": 3262.0,
+    "margin_chg": -102.0,
+    "short": 22.0,
+    "short_chg": -4.0,
+    "bias20": 4.4,
+    "ret_5d": 28.3,
+    "ret_20d": -15.7
+   },
+   "fund_score": 81.2,
+   "flow_score": 39.5,
+   "tags": [
+    "10月營收 YoY +203%",
+    "單季 EPS YoY +262%",
+    "本益比 38.6",
+    "外資 -138 張",
+    "投信 +106 張",
+    "投信連買 3 天",
+    "外資連賣 5 天",
+    "融資 -102 張"
+   ],
+   "warnings": [
+    "散戶看多、法人賣超"
+   ],
+   "score": 56.5,
+   "signal": "看多",
+   "buy": 46,
+   "buy_label": "中性觀望",
+   "buy_why": [
+    {
+     "pos": true,
+     "text": "基本面強"
+    },
+    {
+     "pos": false,
+     "text": "散戶看多、法人賣超"
+    },
+    {
+     "pos": false,
+     "text": "法人偏賣"
+    }
+   ],
+   "rank": 16,
+   "profile": {
+    "industry": "PCB 銅箔基板",
+    "business": "全球無鹵素銅箔基板龍頭，主攻高頻高速材料，廣泛應用於AI伺服器、交換器及手機，為輝達等雲端大廠核心供應商。",
+    "themes": [
+     "AI 伺服器",
+     "高階銅箔基板",
+     "800G交換器",
+     "GB200概念股",
+     "低軌衛星"
+    ]
+   }
   },
   {
    "code": "2368",
-   "buzz": 20.0,
-   "posts": 3.2,
-   "comments": 4,
-   "push": 3,
+   "buzz": 6.0,
+   "posts": 0.8,
+   "comments": 2,
+   "push": 0,
    "boo": 0,
-   "sentiment": 0.196,
+   "sentiment": 0.5,
    "src": [
     "PTT"
    ],
    "links": [],
    "name": "金像電",
    "market": "上市",
-   "close": 995.0,
-   "pct": 9.94,
-   "buzz_score": 48.4,
+   "close": 929.0,
+   "pct": -6.63,
+   "buzz_score": 30.5,
    "fund": {
-    "pe": 29.84,
-    "dy": 0.98,
-    "pb": 9.82,
+    "pe": 27.86,
+    "dy": 1.05,
+    "pb": 9.17,
     "rev_ym": "2026-10",
     "rev_yoy": 76.17971022116946,
     "rev_mom": 6.36478982124626,
@@ -2107,33 +1820,36 @@
     "trust": 551,
     "dealer": -130,
     "inst": -272,
-    "foreign_5d": -4796,
-    "trust_5d": 5903,
-    "foreign_streak": -3,
-    "trust_streak": 2,
-    "margin": 5974.0,
-    "margin_chg": 261.0,
-    "short": 278.0,
-    "short_chg": 45.0,
-    "bias20": 2.0,
-    "ret_5d": 30.7,
-    "ret_20d": -8.9
+    "foreign_5d": -5170,
+    "trust_5d": 5507,
+    "foreign_streak": -4,
+    "trust_streak": 3,
+    "margin": 5837.0,
+    "margin_chg": -137.0,
+    "short": 208.0,
+    "short_chg": -70.0,
+    "bias20": 12.2,
+    "ret_5d": 30.4,
+    "ret_20d": -3.8
    },
    "fund_score": 81.2,
-   "flow_score": 31.8,
+   "flow_score": 40.9,
    "tags": [
     "10月營收 YoY +76%",
     "單季 EPS YoY +88%",
-    "本益比 29.8",
+    "本益比 27.9",
     "外資 -692 張",
     "投信 +551 張",
-    "外資連賣 3 天",
-    "融資 +261 張"
+    "投信連買 3 天",
+    "外資連賣 4 天",
+    "融資 -137 張"
    ],
-   "warnings": [],
-   "score": 58.9,
-   "signal": "中性",
-   "buy": 50,
+   "warnings": [
+    "散戶看多、法人賣超"
+   ],
+   "score": 56.5,
+   "signal": "看多",
+   "buy": 48,
    "buy_label": "中性觀望",
    "buy_why": [
     {
@@ -2142,11 +1858,337 @@
     },
     {
      "pos": false,
-     "text": "法人偏賣"
+     "text": "散戶看多、法人賣超"
     },
     {
      "pos": false,
-     "text": "5 日已漲 31%"
+     "text": "5 日已漲 30%"
+    }
+   ],
+   "rank": 17
+  },
+  {
+   "code": "1802",
+   "buzz": 6.0,
+   "posts": 0.8,
+   "comments": 2,
+   "push": 1,
+   "boo": 0,
+   "sentiment": 0.568,
+   "src": [
+    "PTT"
+   ],
+   "links": [],
+   "name": "台玻",
+   "market": "上市",
+   "close": 56.4,
+   "pct": -5.53,
+   "buzz_score": 30.5,
+   "fund": {
+    "pe": 33.18,
+    "pb": 2.97,
+    "rev_ym": "2026-10",
+    "rev_yoy": 56.48543728626003,
+    "rev_mom": 12.041842238913258,
+    "eps_period": "2026Q3",
+    "eps_ytd": 1.57,
+    "eps_q": [
+     [
+      "2024Q4",
+      -0.02
+     ],
+     [
+      "2025Q1",
+      -0.13
+     ],
+     [
+      "2025Q2",
+      -0.3
+     ],
+     [
+      "2025Q3",
+      0.1
+     ],
+     [
+      "2025Q4",
+      0.13
+     ],
+     [
+      "2026Q1",
+      0.2
+     ],
+     [
+      "2026Q2",
+      0.44
+     ],
+     [
+      "2026Q3",
+      0.93
+     ]
+    ],
+    "gross_margin": 25.4,
+    "op_margin": 15.7,
+    "foreign": -3017,
+    "trust": 0,
+    "dealer": -2018,
+    "inst": -5035,
+    "foreign_5d": -91868,
+    "trust_5d": -17204,
+    "foreign_streak": -2,
+    "trust_streak": 0,
+    "margin": 65611.0,
+    "margin_chg": -7354.0,
+    "short": 753.0,
+    "short_chg": -327.0,
+    "bias20": -5.5,
+    "ret_5d": 6.7,
+    "ret_20d": -2.7
+   },
+   "fund_score": 75.0,
+   "flow_score": 35.6,
+   "tags": [
+    "10月營收 YoY +56%",
+    "本益比 33.2",
+    "外資 -3,017 張",
+    "融資 -7,354 張"
+   ],
+   "warnings": [
+    "散戶看多、法人賣超"
+   ],
+   "score": 54.3,
+   "signal": "看多",
+   "buy": 58,
+   "buy_label": "中性觀望",
+   "buy_why": [
+    {
+     "pos": true,
+     "text": "基本面強"
+    },
+    {
+     "pos": true,
+     "text": "股價離月線不遠，位階不高"
+    },
+    {
+     "pos": false,
+     "text": "散戶看多、法人賣超"
+    },
+    {
+     "pos": false,
+     "text": "法人偏賣"
+    }
+   ],
+   "rank": 18
+  },
+  {
+   "code": "2412",
+   "buzz": 6.0,
+   "posts": 0.4,
+   "comments": 4,
+   "push": 1,
+   "boo": 0,
+   "sentiment": 0.353,
+   "src": [
+    "PTT"
+   ],
+   "links": [],
+   "name": "中華電",
+   "market": "上市",
+   "close": 165.5,
+   "pct": -0.6,
+   "buzz_score": 30.5,
+   "fund": {
+    "pe": 30.37,
+    "dy": 3.14,
+    "pb": 3.39,
+    "rev_ym": "2026-10",
+    "rev_yoy": 13.447801238423756,
+    "rev_mom": -2.668486700785817,
+    "eps_period": "2026Q3",
+    "eps_ytd": 4.25,
+    "eps_q": [
+     [
+      "2024Q4",
+      1.16
+     ],
+     [
+      "2025Q1",
+      1.26
+     ],
+     [
+      "2025Q2",
+      1.31
+     ],
+     [
+      "2025Q3",
+      1.22
+     ],
+     [
+      "2025Q4",
+      1.2
+     ],
+     [
+      "2026Q1",
+      1.3
+     ],
+     [
+      "2026Q2",
+      1.38
+     ],
+     [
+      "2026Q3",
+      1.57
+     ]
+    ],
+    "eps_q_yoy": 28.7,
+    "gross_margin": 37.9,
+    "op_margin": 22.1,
+    "foreign": -24273,
+    "trust": 22766,
+    "dealer": 898,
+    "inst": -609,
+    "foreign_5d": -59883,
+    "trust_5d": 83169,
+    "foreign_streak": -6,
+    "trust_streak": 8,
+    "margin": 1348.0,
+    "margin_chg": 222.0,
+    "short": 848.0,
+    "short_chg": -33.0,
+    "bias20": 1.1,
+    "ret_5d": 0.3,
+    "ret_20d": 3.4
+   },
+   "fund_score": 66.0,
+   "flow_score": 44.2,
+   "tags": [
+    "10月營收 YoY +13%",
+    "單季 EPS YoY +29%",
+    "本益比 30.4",
+    "外資 -24,273 張",
+    "投信 +22,766 張",
+    "投信連買 8 天",
+    "外資連賣 6 天",
+    "融資 +222 張"
+   ],
+   "warnings": [
+    "散戶看多、法人賣超"
+   ],
+   "score": 52.8,
+   "signal": "看多",
+   "buy": 57,
+   "buy_label": "中性觀望",
+   "buy_why": [
+    {
+     "pos": true,
+     "text": "股價離月線不遠，位階不高"
+    },
+    {
+     "pos": false,
+     "text": "散戶看多、法人賣超"
+    }
+   ],
+   "rank": 19
+  },
+  {
+   "code": "2485",
+   "buzz": 6.0,
+   "posts": 0.4,
+   "comments": 4,
+   "push": 3,
+   "boo": 0,
+   "sentiment": 0.442,
+   "src": [
+    "PTT"
+   ],
+   "links": [],
+   "name": "兆赫",
+   "market": "上市",
+   "close": 28.85,
+   "pct": 9.9,
+   "buzz_score": 30.5,
+   "fund": {
+    "pe": 33.94,
+    "pb": 1.72,
+    "rev_ym": "2026-10",
+    "rev_yoy": -72.6912639208426,
+    "rev_mom": -25.885774351786967,
+    "eps_period": "2026Q3",
+    "eps_ytd": 0.49,
+    "eps_q": [
+     [
+      "2024Q4",
+      -0.75
+     ],
+     [
+      "2025Q1",
+      -0.6
+     ],
+     [
+      "2025Q2",
+      -0.69
+     ],
+     [
+      "2025Q3",
+      -0.04
+     ],
+     [
+      "2025Q4",
+      0.37
+     ],
+     [
+      "2026Q1",
+      0.41
+     ],
+     [
+      "2026Q2",
+      0.15
+     ],
+     [
+      "2026Q3",
+      -0.07
+     ]
+    ],
+    "gross_margin": 16.2,
+    "op_margin": 1.4,
+    "foreign": -609,
+    "trust": 0,
+    "dealer": -95,
+    "inst": -704,
+    "foreign_5d": 682,
+    "trust_5d": 0,
+    "foreign_streak": -1,
+    "trust_streak": 0,
+    "margin": 9613.0,
+    "margin_chg": 477.0,
+    "short": 282.0,
+    "short_chg": 104.0,
+    "bias20": 8.9,
+    "ret_5d": 31.5,
+    "ret_20d": -8.1
+   },
+   "fund_score": 41.7,
+   "flow_score": 52.1,
+   "tags": [
+    "10月營收 YoY -73%",
+    "本益比 33.9",
+    "外資 -609 張",
+    "融資 +477 張"
+   ],
+   "warnings": [
+    "營收大幅衰退"
+   ],
+   "score": 51.0,
+   "signal": "看多",
+   "buy": 37,
+   "buy_label": "暫不建議",
+   "buy_why": [
+    {
+     "pos": false,
+     "text": "營收大幅衰退"
+    },
+    {
+     "pos": false,
+     "text": "5 日已漲 32%"
     }
    ],
    "rank": 20
@@ -2154,87 +2196,87 @@
  ],
  "flow_picks": [
   {
-   "code": "1808",
-   "name": "潤隆",
-   "market": "上市",
-   "close": 35.7,
-   "pct": 7.05,
+   "code": "1785",
+   "name": "光洋科",
+   "market": "上櫃",
+   "close": 84.3,
+   "pct": 7.39,
    "fund": {
-    "pe": 5.79,
-    "dy": 4.2,
-    "pb": 2.05,
+    "pe": 9.56,
+    "dy": 2.55,
+    "pb": 2.62,
     "rev_ym": "2026-10",
-    "rev_yoy": 41625.77535624476,
-    "rev_mom": -18.464900032021855,
+    "rev_yoy": 52.8010012201399,
+    "rev_mom": 0.6780029537815316,
     "eps_period": "2026Q3",
-    "eps_ytd": 3.17,
+    "eps_ytd": 6.34,
     "eps_q": [
      [
       "2024Q4",
-      -0.24
+      1.09
      ],
      [
       "2025Q1",
-      -0.15
+      0.6
      ],
      [
       "2025Q2",
-      -0.08
+      -0.5
      ],
      [
       "2025Q3",
-      -0.14
+      1.17
      ],
      [
       "2025Q4",
-      1.73
+      1.87
      ],
      [
       "2026Q1",
-      1.06
+      2.54
      ],
      [
       "2026Q2",
-      1.46
+      1.11
      ],
      [
       "2026Q3",
-      0.61
+      2.69
      ]
     ],
-    "eps_turnaround": true,
-    "gross_margin": 26.9,
-    "op_margin": 21.7,
-    "foreign": 209,
-    "trust": 0,
-    "dealer": 5,
-    "inst": 214,
-    "foreign_5d": 2219,
-    "trust_5d": 0,
-    "foreign_streak": 5,
-    "trust_streak": 0,
-    "margin": 3109.0,
-    "margin_chg": 20.0,
-    "short": 1.0,
-    "bias20": 6.4,
-    "ret_5d": 17.7,
-    "ret_20d": 4.9
+    "eps_q_yoy": 129.9,
+    "gross_margin": 15.5,
+    "op_margin": 11.7,
+    "foreign": 2696,
+    "trust": -4,
+    "dealer": -6,
+    "inst": 2685,
+    "foreign_5d": 2844,
+    "trust_5d": -8,
+    "foreign_streak": 1,
+    "trust_streak": -1,
+    "margin": 22988.0,
+    "margin_chg": -88.0,
+    "short": 66.0,
+    "short_chg": -1.0,
+    "bias20": 4.3,
+    "ret_5d": 12.3,
+    "ret_20d": -3.4
    },
-   "fund_score": 90.0,
-   "flow_score": 89.1,
+   "fund_score": 92.5,
+   "flow_score": 85.0,
    "tags": [
-    "10月營收 YoY +41626%",
-    "單季轉虧為盈",
-    "本益比 5.8",
-    "殖利率 4.2%",
-    "外資 +209 張",
-    "外資連買 5 天",
-    "融資 +20 張"
+    "10月營收 YoY +53%",
+    "單季 EPS YoY +130%",
+    "本益比 9.6",
+    "外資 +2,696 張",
+    "投信 -4 張",
+    "融資 -88 張"
    ],
    "warnings": [],
-   "score": 89.5,
+   "score": 88.4,
    "signal": "法人買",
-   "buy": 85,
+   "buy": 84,
    "buy_label": "可考慮買進",
    "buy_why": [
     {
@@ -2249,88 +2291,89 @@
    "rank": 1
   },
   {
-   "code": "2316",
-   "name": "楠梓電",
+   "code": "2404",
+   "name": "漢唐",
    "market": "上市",
-   "close": 111.5,
-   "pct": 9.31,
+   "close": 928.0,
+   "pct": 1.98,
    "fund": {
-    "pe": 7.07,
-    "dy": 1.79,
-    "pb": 1.29,
+    "pe": 12.47,
+    "dy": 4.31,
+    "pb": 7.78,
     "rev_ym": "2026-10",
-    "rev_yoy": 38.48297862945955,
-    "rev_mom": 1.2252291505293054,
+    "rev_yoy": 55.99925704609442,
+    "rev_mom": 19.681613912246362,
     "eps_period": "2026Q3",
-    "eps_ytd": 13.31,
+    "eps_ytd": 60.42,
     "eps_q": [
      [
       "2024Q4",
-      1.28
+      10.48
      ],
      [
       "2025Q1",
-      1.46
+      10.55
      ],
      [
       "2025Q2",
-      4.15
+      7.41
      ],
      [
       "2025Q3",
-      5.19
+      16.11
      ],
      [
       "2025Q4",
-      2.57
+      14.01
      ],
      [
       "2026Q1",
-      3.53
+      16.31
      ],
      [
       "2026Q2",
-      3.02
+      19.92
      ],
      [
       "2026Q3",
-      6.76
+      24.19
      ]
     ],
-    "eps_q_yoy": 30.3,
-    "gross_margin": 5.1,
-    "op_margin": -6.3,
-    "foreign": -833,
-    "trust": 1927,
-    "dealer": -7,
-    "inst": 1087,
-    "foreign_5d": 537,
-    "trust_5d": 0,
-    "foreign_streak": -1,
-    "trust_streak": 0,
-    "margin": 3492.0,
-    "margin_chg": 306.0,
-    "short": 102.0,
-    "short_chg": 22.0,
-    "bias20": 9.8,
-    "ret_5d": 34.0,
-    "ret_20d": -9.6
+    "eps_q_yoy": 50.2,
+    "gross_margin": 24.5,
+    "op_margin": 20.6,
+    "foreign": 183,
+    "trust": 161,
+    "dealer": -2,
+    "inst": 342,
+    "foreign_5d": 364,
+    "trust_5d": -169,
+    "foreign_streak": 2,
+    "trust_streak": 1,
+    "margin": 1544.0,
+    "margin_chg": -26.0,
+    "short": 12.0,
+    "short_chg": 3.0,
+    "bias20": 5.8,
+    "ret_5d": 16.1,
+    "ret_20d": -6.8
    },
-   "fund_score": 87.0,
+   "fund_score": 92.5,
    "flow_score": 85.0,
    "tags": [
-    "10月營收 YoY +38%",
-    "單季 EPS YoY +30%",
-    "本益比 7.1",
-    "外資 -833 張",
-    "投信 +1,927 張",
-    "融資 +306 張"
+    "10月營收 YoY +56%",
+    "單季 EPS YoY +50%",
+    "本益比 12.5",
+    "殖利率 4.3%",
+    "外資 +183 張",
+    "投信 +161 張",
+    "融資 -26 張"
    ],
    "warnings": [],
-   "score": 85.9,
+   "score": 88.4,
    "signal": "法人買",
-   "buy": 71,
-   "buy_label": "偏多觀察",
+   "buy": 84,
+   "buy_label": "可考慮買進",
    "buy_why": [
     {
      "pos": true,
@@ -2339,95 +2382,91 @@
     {
      "pos": true,
      "text": "法人站在買方"
-    },
-    {
-     "pos": false,
-     "text": "5 日已漲 34%"
     }
    ],
    "rank": 2
   },
   {
-   "code": "5013",
-   "name": "強新",
+   "code": "6265",
+   "name": "方土昶",
    "market": "上櫃",
-   "close": 40.95,
-   "pct": -7.77,
+   "close": 31.45,
+   "pct": 5.18,
    "fund": {
-    "pe": 14.01,
-    "dy": 1.58,
-    "pb": 1.43,
+    "pe": 2.79,
+    "dy": 0.0,
+    "pb": 1.36,
     "rev_ym": "2026-10",
-    "rev_yoy": 39.862467828005286,
-    "rev_mom": 7.2995510920293105,
+    "rev_yoy": 176.96406788366468,
+    "rev_mom": -43.575467708392374,
     "eps_period": "2026Q3",
-    "eps_ytd": 2.76,
+    "eps_ytd": 9.78,
     "eps_q": [
      [
       "2024Q4",
-      0.31
+      0.07
      ],
      [
       "2025Q1",
-      0.41
+      -0.1
      ],
      [
       "2025Q2",
-      0.22
+      -0.99
      ],
      [
       "2025Q3",
-      0.41
+      0.85
      ],
      [
       "2025Q4",
-      0.41
+      0.92
      ],
      [
       "2026Q1",
-      0.38
+      1.67
      ],
      [
       "2026Q2",
-      0.98
+      4.77
      ],
      [
       "2026Q3",
-      1.39
+      3.34
      ]
     ],
-    "eps_q_yoy": 239.0,
-    "gross_margin": 15.5,
-    "op_margin": 10.0,
-    "foreign": 172,
+    "eps_q_yoy": 292.9,
+    "gross_margin": 34.2,
+    "op_margin": 31.8,
+    "foreign": 328,
     "trust": 0,
     "dealer": 0,
-    "inst": 172,
-    "foreign_5d": 625,
+    "inst": 327,
+    "foreign_5d": 241,
     "trust_5d": 0,
     "foreign_streak": 1,
     "trust_streak": 0,
-    "margin": 1112.0,
-    "margin_chg": 68.0,
-    "short": 11.0,
-    "short_chg": -11.0,
-    "bias20": -29.7,
-    "ret_5d": -19.9,
-    "ret_20d": -25.7
+    "margin": 4532.0,
+    "margin_chg": -2.0,
+    "short": 104.0,
+    "short_chg": -4.0,
+    "bias20": -7.8,
+    "ret_5d": 6.6,
+    "ret_20d": -26.1
    },
-   "fund_score": 92.4,
-   "flow_score": 79.6,
+   "fund_score": 92.5,
+   "flow_score": 85.0,
    "tags": [
-    "10月營收 YoY +40%",
-    "單季 EPS YoY +239%",
-    "本益比 14.0",
-    "外資 +172 張",
-    "融資 +68 張"
+    "10月營收 YoY +177%",
+    "單季 EPS YoY +293%",
+    "本益比 2.8",
+    "外資 +328 張",
+    "融資 -2 張"
    ],
    "warnings": [],
-   "score": 85.4,
+   "score": 88.4,
    "signal": "法人買",
-   "buy": 78,
+   "buy": 87,
    "buy_label": "可考慮買進",
    "buy_why": [
     {
@@ -2437,501 +2476,20 @@
     {
      "pos": true,
      "text": "法人站在買方"
-    },
-    {
-     "pos": false,
-     "text": "跌破月線 -30%，趨勢未止穩"
     }
    ],
    "rank": 3
   },
   {
-   "code": "6190",
-   "name": "萬泰科",
-   "market": "上櫃",
-   "close": 68.0,
-   "pct": 9.85,
-   "fund": {
-    "pe": 20.91,
-    "dy": 3.12,
-    "pb": 2.73,
-    "rev_ym": "2026-10",
-    "rev_yoy": 59.92642396876225,
-    "rev_mom": -0.6721470413309326,
-    "eps_period": "2026Q3",
-    "eps_ytd": 2.62,
-    "eps_q": [
-     [
-      "2024Q4",
-      0.52
-     ],
-     [
-      "2025Q1",
-      0.72
-     ],
-     [
-      "2025Q2",
-      0.39
-     ],
-     [
-      "2025Q3",
-      0.54
-     ],
-     [
-      "2025Q4",
-      0.55
-     ],
-     [
-      "2026Q1",
-      0.43
-     ],
-     [
-      "2026Q2",
-      0.92
-     ],
-     [
-      "2026Q3",
-      1.25
-     ]
-    ],
-    "eps_q_yoy": 131.5,
-    "gross_margin": 16.2,
-    "op_margin": 7.9,
-    "foreign": 2159,
-    "trust": 0,
-    "dealer": -36,
-    "inst": 2123,
-    "foreign_5d": 2271,
-    "trust_5d": 0,
-    "foreign_streak": 3,
-    "trust_streak": 0,
-    "margin": 8087.0,
-    "margin_chg": 640.0,
-    "short": 200.0,
-    "short_chg": -111.0,
-    "bias20": 14.8,
-    "ret_5d": 25.9,
-    "ret_20d": 12.2
-   },
-   "fund_score": 87.5,
-   "flow_score": 83.3,
-   "tags": [
-    "10月營收 YoY +60%",
-    "單季 EPS YoY +132%",
-    "本益比 20.9",
-    "外資 +2,159 張",
-    "外資連買 3 天",
-    "融資 +640 張"
-   ],
-   "warnings": [],
-   "score": 85.2,
-   "signal": "法人買",
-   "buy": 71,
-   "buy_label": "偏多觀察",
-   "buy_why": [
-    {
-     "pos": true,
-     "text": "基本面強"
-    },
-    {
-     "pos": true,
-     "text": "法人站在買方"
-    },
-    {
-     "pos": false,
-     "text": "5 日已漲 26%"
-    }
-   ],
-   "rank": 4
-  },
-  {
-   "code": "8415",
-   "name": "大國鋼",
-   "market": "上櫃",
-   "close": 42.5,
-   "pct": -0.23,
-   "fund": {
-    "pe": 9.26,
-    "dy": 3.52,
-    "pb": 1.37,
-    "rev_ym": "2026-10",
-    "rev_yoy": 43.826288112215344,
-    "rev_mom": 10.065934700640575,
-    "eps_period": "2026Q3",
-    "eps_ytd": 3.94,
-    "eps_q": [
-     [
-      "2024Q4",
-      0.29
-     ],
-     [
-      "2025Q1",
-      0.74
-     ],
-     [
-      "2025Q2",
-      0.48
-     ],
-     [
-      "2025Q3",
-      1.13
-     ],
-     [
-      "2025Q4",
-      0.7
-     ],
-     [
-      "2026Q1",
-      1.03
-     ],
-     [
-      "2026Q2",
-      1.14
-     ],
-     [
-      "2026Q3",
-      1.77
-     ]
-    ],
-    "eps_q_yoy": 56.6,
-    "gross_margin": 39.6,
-    "op_margin": 22.3,
-    "foreign": 217,
-    "trust": 0,
-    "dealer": 0,
-    "inst": 217,
-    "foreign_5d": 1417,
-    "trust_5d": 0,
-    "foreign_streak": 3,
-    "trust_streak": 0,
-    "margin": 2797.0,
-    "margin_chg": 167.0,
-    "short": 71.0,
-    "short_chg": 2.0,
-    "bias20": 8.7,
-    "ret_5d": 6.6,
-    "ret_20d": 18.4
-   },
-   "fund_score": 92.5,
-   "flow_score": 78.6,
-   "tags": [
-    "10月營收 YoY +44%",
-    "單季 EPS YoY +57%",
-    "本益比 9.3",
-    "外資 +217 張",
-    "外資連買 3 天",
-    "融資 +167 張"
-   ],
-   "warnings": [],
-   "score": 84.9,
-   "signal": "法人買",
-   "buy": 78,
-   "buy_label": "可考慮買進",
-   "buy_why": [
-    {
-     "pos": true,
-     "text": "基本面強"
-    },
-    {
-     "pos": true,
-     "text": "法人站在買方"
-    }
-   ],
-   "rank": 5
-  },
-  {
-   "code": "2597",
-   "name": "潤弘",
-   "market": "上市",
-   "close": 193.0,
-   "pct": 0.0,
-   "fund": {
-    "pe": 16.33,
-    "dy": 5.01,
-    "pb": 6.74,
-    "rev_ym": "2026-10",
-    "rev_yoy": 30.515788974494512,
-    "rev_mom": 16.04834242022006,
-    "eps_period": "2026Q3",
-    "eps_ytd": 8.32,
-    "eps_q": [
-     [
-      "2024Q4",
-      3.97
-     ],
-     [
-      "2025Q1",
-      2.12
-     ],
-     [
-      "2025Q2",
-      2.4
-     ],
-     [
-      "2025Q3",
-      3.08
-     ],
-     [
-      "2025Q4",
-      3.5
-     ],
-     [
-      "2026Q1",
-      2.38
-     ],
-     [
-      "2026Q2",
-      2.7
-     ],
-     [
-      "2026Q3",
-      3.24
-     ]
-    ],
-    "eps_q_yoy": 5.2,
-    "gross_margin": 17.4,
-    "op_margin": 13.2,
-    "foreign": 236,
-    "trust": 0,
-    "dealer": 28,
-    "inst": 263,
-    "foreign_5d": 2679,
-    "trust_5d": 312,
-    "foreign_streak": 10,
-    "trust_streak": 0,
-    "margin": 308.0,
-    "margin_chg": 10.0,
-    "short": 2.0,
-    "short_chg": 0.0,
-    "bias20": 10.1,
-    "ret_5d": 10.0,
-    "ret_20d": 12.6
-   },
-   "fund_score": 72.7,
-   "flow_score": 90.0,
-   "tags": [
-    "10月營收 YoY +31%",
-    "單季 EPS YoY +5%",
-    "本益比 16.3",
-    "殖利率 5.0%",
-    "外資 +236 張",
-    "外資連買 10 天",
-    "融資 +10 張"
-   ],
-   "warnings": [],
-   "score": 82.2,
-   "signal": "法人買",
-   "buy": 75,
-   "buy_label": "可考慮買進",
-   "buy_why": [
-    {
-     "pos": true,
-     "text": "法人站在買方"
-    }
-   ],
-   "rank": 6
-  },
-  {
-   "code": "8070",
-   "name": "長華*",
-   "market": "上市",
-   "close": 42.6,
-   "pct": 1.91,
-   "fund": {
-    "pe": 24.07,
-    "dy": 6.36,
-    "pb": 1.03,
-    "rev_ym": "2026-10",
-    "rev_yoy": 37.337168356978516,
-    "rev_mom": -0.2185118805218675,
-    "eps_period": "2026Q3",
-    "eps_ytd": 2.25,
-    "eps_q": [
-     [
-      "2024Q4",
-      0.48
-     ],
-     [
-      "2025Q1",
-      0.47
-     ],
-     [
-      "2025Q2",
-      0.16
-     ],
-     [
-      "2025Q3",
-      0.86
-     ],
-     [
-      "2025Q4",
-      -0.47
-     ],
-     [
-      "2026Q1",
-      0.51
-     ],
-     [
-      "2026Q2",
-      0.78
-     ],
-     [
-      "2026Q3",
-      0.95
-     ]
-    ],
-    "eps_q_yoy": 10.5,
-    "gross_margin": 19.8,
-    "op_margin": 12.6,
-    "foreign": 412,
-    "trust": 1,
-    "dealer": 6,
-    "inst": 419,
-    "foreign_5d": 1002,
-    "trust_5d": -3009,
-    "foreign_streak": -1,
-    "trust_streak": 0,
-    "margin": 5141.0,
-    "margin_chg": 11.0,
-    "short": 6.0,
-    "short_chg": -1.0,
-    "bias20": -5.2,
-    "ret_5d": 8.5,
-    "ret_20d": -11.6
-   },
-   "fund_score": 76.6,
-   "flow_score": 85.0,
-   "tags": [
-    "10月營收 YoY +37%",
-    "單季 EPS YoY +10%",
-    "本益比 24.1",
-    "殖利率 6.4%",
-    "外資 +412 張",
-    "投信 +1 張",
-    "融資 +11 張"
-   ],
-   "warnings": [],
-   "score": 81.2,
-   "signal": "法人買",
-   "buy": 82,
-   "buy_label": "可考慮買進",
-   "buy_why": [
-    {
-     "pos": true,
-     "text": "基本面強"
-    },
-    {
-     "pos": true,
-     "text": "法人站在買方"
-    }
-   ],
-   "rank": 7
-  },
-  {
-   "code": "3023",
-   "name": "信邦",
-   "market": "上市",
-   "close": 262.5,
-   "pct": -1.32,
-   "fund": {
-    "pe": 18.6,
-    "dy": 3.81,
-    "pb": 3.55,
-    "rev_ym": "2026-10",
-    "rev_yoy": 31.997039460870244,
-    "rev_mom": 1.18631652407198,
-    "eps_period": "2026Q3",
-    "eps_ytd": 11.16,
-    "eps_q": [
-     [
-      "2024Q4",
-      3.05
-     ],
-     [
-      "2025Q1",
-      3.85
-     ],
-     [
-      "2025Q2",
-      3.16
-     ],
-     [
-      "2025Q3",
-      3.05
-     ],
-     [
-      "2025Q4",
-      2.96
-     ],
-     [
-      "2026Q1",
-      3.6
-     ],
-     [
-      "2026Q2",
-      3.76
-     ],
-     [
-      "2026Q3",
-      3.79
-     ]
-    ],
-    "eps_q_yoy": 24.3,
-    "gross_margin": 24.3,
-    "op_margin": 10.5,
-    "foreign": 124,
-    "trust": 52,
-    "dealer": 22,
-    "inst": 198,
-    "foreign_5d": 535,
-    "trust_5d": 890,
-    "foreign_streak": 1,
-    "trust_streak": -1,
-    "margin": 1199.0,
-    "margin_chg": 19.0,
-    "short": 12.0,
-    "short_chg": 0.0,
-    "bias20": 2.0,
-    "ret_5d": 0.9,
-    "ret_20d": 7.0
-   },
-   "fund_score": 78.1,
-   "flow_score": 81.6,
-   "tags": [
-    "10月營收 YoY +32%",
-    "單季 EPS YoY +24%",
-    "本益比 18.6",
-    "外資 +124 張",
-    "投信 +52 張",
-    "融資 +19 張"
-   ],
-   "warnings": [],
-   "score": 80.0,
-   "signal": "法人買",
-   "buy": 81,
-   "buy_label": "可考慮買進",
-   "buy_why": [
-    {
-     "pos": true,
-     "text": "基本面強"
-    },
-    {
-     "pos": true,
-     "text": "法人站在買方"
-    }
-   ],
-   "rank": 8
-  },
-  {
    "code": "4916",
    "name": "事欣科",
    "market": "上市",
-   "close": 90.9,
-   "pct": 9.92,
+   "close": 99.9,
+   "pct": 9.9,
    "fund": {
-    "pe": 11.96,
-    "dy": 0.55,
-    "pb": 2.97,
+    "pe": 13.14,
+    "dy": 0.5,
+    "pb": 3.26,
     "rev_ym": "2026-10",
     "rev_yoy": 112.42760478951273,
     "rev_mom": 17.62381648472494,
@@ -2978,31 +2536,131 @@
     "trust": 0,
     "dealer": 127,
     "inst": 2245,
-    "foreign_5d": -1871,
+    "foreign_5d": 366,
     "trust_5d": 0,
-    "foreign_streak": 2,
+    "foreign_streak": 3,
     "trust_streak": 0,
-    "margin": 11724.0,
-    "margin_chg": 128.0,
-    "short": 413.0,
-    "short_chg": 83.0,
-    "bias20": 3.5,
-    "ret_5d": 11.0,
-    "ret_20d": -0.1
+    "margin": 11397.0,
+    "margin_chg": -327.0,
+    "short": 515.0,
+    "short_chg": 102.0,
+    "bias20": 13.1,
+    "ret_5d": 32.2,
+    "ret_20d": 6.8
    },
    "fund_score": 92.5,
-   "flow_score": 65.0,
+   "flow_score": 83.3,
    "tags": [
     "10月營收 YoY +112%",
     "單季 EPS YoY +200%",
-    "本益比 12.0",
+    "本益比 13.1",
     "外資 +2,117 張",
-    "融資 +128 張"
+    "外資連買 3 天",
+    "融資 -327 張"
    ],
    "warnings": [],
-   "score": 77.4,
+   "score": 87.4,
    "signal": "法人買",
-   "buy": 77,
+   "buy": 73,
+   "buy_label": "偏多觀察",
+   "buy_why": [
+    {
+     "pos": true,
+     "text": "基本面強"
+    },
+    {
+     "pos": true,
+     "text": "法人站在買方"
+    },
+    {
+     "pos": false,
+     "text": "5 日已漲 32%"
+    }
+   ],
+   "rank": 4
+  },
+  {
+   "code": "8096",
+   "name": "擎亞",
+   "market": "上櫃",
+   "close": 61.7,
+   "pct": 7.68,
+   "fund": {
+    "pe": 6.5,
+    "dy": 0.87,
+    "pb": 2.11,
+    "rev_ym": "2026-10",
+    "rev_yoy": 370.3233513829041,
+    "rev_mom": 12.755019333293639,
+    "eps_period": "2026Q3",
+    "eps_ytd": 8.51,
+    "eps_q": [
+     [
+      "2024Q4",
+      0.34
+     ],
+     [
+      "2025Q1",
+      1.08
+     ],
+     [
+      "2025Q2",
+      -0.51
+     ],
+     [
+      "2025Q3",
+      0.0
+     ],
+     [
+      "2025Q4",
+      0.31
+     ],
+     [
+      "2026Q1",
+      1.9
+     ],
+     [
+      "2026Q2",
+      1.4
+     ],
+     [
+      "2026Q3",
+      5.2
+     ]
+    ],
+    "eps_turnaround": true,
+    "gross_margin": 4.3,
+    "op_margin": 2.7,
+    "foreign": 290,
+    "trust": 0,
+    "dealer": 29,
+    "inst": 319,
+    "foreign_5d": 750,
+    "trust_5d": 0,
+    "foreign_streak": 3,
+    "trust_streak": 0,
+    "margin": 8116.0,
+    "margin_chg": 52.0,
+    "short": 39.0,
+    "short_chg": -8.0,
+    "bias20": -4.3,
+    "ret_5d": 12.8,
+    "ret_20d": -23.3
+   },
+   "fund_score": 90.0,
+   "flow_score": 83.3,
+   "tags": [
+    "10月營收 YoY +370%",
+    "單季轉虧為盈",
+    "本益比 6.5",
+    "外資 +290 張",
+    "外資連買 3 天",
+    "融資 +52 張"
+   ],
+   "warnings": [],
+   "score": 86.3,
+   "signal": "法人買",
+   "buy": 86,
    "buy_label": "可考慮買進",
    "buy_why": [
     {
@@ -3011,90 +2669,377 @@
     },
     {
      "pos": true,
-     "text": "股價離月線不遠，位階不高"
+     "text": "法人站在買方"
     }
    ],
-   "rank": 9
+   "rank": 5
   },
   {
-   "code": "1504",
-   "name": "東元",
-   "market": "上市",
-   "close": 57.4,
-   "pct": 5.51,
+   "code": "5425",
+   "name": "台半",
+   "market": "上櫃",
+   "close": 69.9,
+   "pct": 5.91,
    "fund": {
-    "pe": 20.28,
-    "dy": 3.48,
-    "pb": 1.39,
+    "pe": 20.56,
+    "dy": 3.06,
+    "pb": 1.99,
     "rev_ym": "2026-10",
-    "rev_yoy": 16.1438131997497,
-    "rev_mom": -2.4348948734890747,
+    "rev_yoy": 34.38985814766789,
+    "rev_mom": 6.382627725874001,
     "eps_period": "2026Q3",
-    "eps_ytd": 2.38,
+    "eps_ytd": 2.61,
     "eps_q": [
      [
       "2024Q4",
-      0.56
+      0.62
      ],
      [
       "2025Q1",
-      0.54
+      0.47
      ],
      [
       "2025Q2",
-      0.69
+      0.17
      ],
      [
       "2025Q3",
-      0.75
+      0.6
      ],
      [
       "2025Q4",
-      0.44
+      0.84
      ],
      [
       "2026Q1",
-      0.51
+      0.7
      ],
      [
       "2026Q2",
-      1.12
+      0.83
      ],
      [
       "2026Q3",
-      0.75
+      1.09
      ]
     ],
-    "eps_q_yoy": 0.0,
-    "gross_margin": 23.9,
-    "op_margin": 9.2,
-    "foreign": 752,
+    "eps_q_yoy": 81.7,
+    "gross_margin": 30.9,
+    "op_margin": 9.9,
+    "foreign": 803,
     "trust": 0,
-    "dealer": 98,
-    "inst": 850,
-    "foreign_5d": 2152,
-    "trust_5d": -43,
-    "foreign_streak": 2,
-    "trust_streak": -2,
-    "margin": 23102.0,
-    "margin_chg": -71.0,
-    "short": 67.0,
-    "short_chg": 2.0,
-    "bias20": -4.8,
-    "ret_5d": 11.6,
-    "ret_20d": -16.2
+    "dealer": 76,
+    "inst": 878,
+    "foreign_5d": 810,
+    "trust_5d": 0,
+    "foreign_streak": 1,
+    "trust_streak": 0,
+    "margin": 8659.0,
+    "margin_chg": 102.0,
+    "short": 14.0,
+    "short_chg": 1.0,
+    "bias20": -2.8,
+    "ret_5d": 11.3,
+    "ret_20d": -17.8
    },
-   "fund_score": 66.1,
+   "fund_score": 85.4,
    "flow_score": 85.0,
    "tags": [
-    "10月營收 YoY +16%",
-    "單季 EPS YoY +0%",
-    "本益比 20.3",
-    "外資 +752 張",
-    "融資 -71 張"
+    "10月營收 YoY +34%",
+    "單季 EPS YoY +82%",
+    "本益比 20.6",
+    "外資 +803 張",
+    "融資 +102 張"
    ],
    "warnings": [],
-   "score": 76.5,
+   "score": 85.2,
+   "signal": "法人買",
+   "buy": 85,
+   "buy_label": "可考慮買進",
+   "buy_why": [
+    {
+     "pos": true,
+     "text": "基本面強"
+    },
+    {
+     "pos": true,
+     "text": "法人站在買方"
+    }
+   ],
+   "rank": 6
+  },
+  {
+   "code": "5340",
+   "name": "建榮",
+   "market": "上櫃",
+   "close": 73.0,
+   "pct": 9.94,
+   "fund": {
+    "pe": 30.32,
+    "dy": 0.9,
+    "pb": 5.13,
+    "rev_ym": "2026-10",
+    "rev_yoy": 53.841222879684416,
+    "rev_mom": 8.818030888569556,
+    "eps_period": "2026Q3",
+    "eps_ytd": 1.78,
+    "eps_q": [
+     [
+      "2024Q4",
+      0.29
+     ],
+     [
+      "2025Q1",
+      0.27
+     ],
+     [
+      "2025Q2",
+      0.11
+     ],
+     [
+      "2025Q3",
+      0.41
+     ],
+     [
+      "2025Q4",
+      0.41
+     ],
+     [
+      "2026Q1",
+      0.46
+     ],
+     [
+      "2026Q2",
+      0.54
+     ],
+     [
+      "2026Q3",
+      0.78
+     ]
+    ],
+    "eps_q_yoy": 90.2,
+    "gross_margin": 23.7,
+    "op_margin": 19.3,
+    "foreign": 935,
+    "trust": 0,
+    "dealer": 13,
+    "inst": 948,
+    "foreign_5d": 710,
+    "trust_5d": 0,
+    "foreign_streak": 2,
+    "trust_streak": 0,
+    "margin": 5222.0,
+    "margin_chg": -66.0,
+    "short": 109.0,
+    "short_chg": 5.0,
+    "bias20": -8.4,
+    "ret_5d": 12.3,
+    "ret_20d": -17.2
+   },
+   "fund_score": 81.2,
+   "flow_score": 85.0,
+   "tags": [
+    "10月營收 YoY +54%",
+    "單季 EPS YoY +90%",
+    "本益比 30.3",
+    "外資 +935 張",
+    "融資 -66 張"
+   ],
+   "warnings": [],
+   "score": 83.3,
+   "signal": "法人買",
+   "buy": 83,
+   "buy_label": "可考慮買進",
+   "buy_why": [
+    {
+     "pos": true,
+     "text": "基本面強"
+    },
+    {
+     "pos": true,
+     "text": "法人站在買方"
+    }
+   ],
+   "rank": 7
+  },
+  {
+   "code": "2317",
+   "name": "鴻海",
+   "market": "上市",
+   "close": 219.0,
+   "pct": 1.15,
+   "fund": {
+    "pe": 13.25,
+    "dy": 3.27,
+    "pb": 1.56,
+    "rev_ym": "2026-10",
+    "rev_yoy": 45.730399518079835,
+    "rev_mom": 12.660294264733395,
+    "eps_period": "2026Q3",
+    "eps_ytd": 13.35,
+    "eps_q": [
+     [
+      "2024Q4",
+      3.34
+     ],
+     [
+      "2025Q1",
+      3.03
+     ],
+     [
+      "2025Q2",
+      3.19
+     ],
+     [
+      "2025Q3",
+      4.15
+     ],
+     [
+      "2025Q4",
+      3.23
+     ],
+     [
+      "2026Q1",
+      3.56
+     ],
+     [
+      "2026Q2",
+      4.27
+     ],
+     [
+      "2026Q3",
+      5.51
+     ]
+    ],
+    "eps_q_yoy": 32.8,
+    "gross_margin": 6.1,
+    "op_margin": 3.7,
+    "foreign": 8216,
+    "trust": 275,
+    "dealer": 424,
+    "inst": 8915,
+    "foreign_5d": -31445,
+    "trust_5d": 3462,
+    "foreign_streak": 2,
+    "trust_streak": 9,
+    "margin": 47492.0,
+    "margin_chg": -868.0,
+    "short": 583.0,
+    "short_chg": -25.0,
+    "bias20": 0.2,
+    "ret_5d": 10.4,
+    "ret_20d": -9.4
+   },
+   "fund_score": 88.2,
+   "flow_score": 76.7,
+   "tags": [
+    "10月營收 YoY +46%",
+    "單季 EPS YoY +33%",
+    "本益比 13.2",
+    "外資 +8,216 張",
+    "投信 +275 張",
+    "投信連買 9 天",
+    "融資 -868 張"
+   ],
+   "warnings": [],
+   "score": 81.9,
+   "signal": "法人買",
+   "buy": 83,
+   "buy_label": "可考慮買進",
+   "buy_why": [
+    {
+     "pos": true,
+     "text": "基本面強"
+    },
+    {
+     "pos": true,
+     "text": "法人站在買方"
+    }
+   ],
+   "rank": 8
+  },
+  {
+   "code": "3293",
+   "name": "鈊象",
+   "market": "上櫃",
+   "close": 810.0,
+   "pct": 3.71,
+   "fund": {
+    "pe": 17.04,
+    "dy": 4.61,
+    "pb": 11.8,
+    "rev_ym": "2026-10",
+    "rev_yoy": 18.72521192108744,
+    "rev_mom": -0.9678427446690189,
+    "eps_period": "2026Q3",
+    "eps_ytd": 35.24,
+    "eps_q": [
+     [
+      "2024Q4",
+      9.12
+     ],
+     [
+      "2025Q1",
+      9.32
+     ],
+     [
+      "2025Q2",
+      8.68
+     ],
+     [
+      "2025Q3",
+      9.9
+     ],
+     [
+      "2025Q4",
+      10.61
+     ],
+     [
+      "2026Q1",
+      11.18
+     ],
+     [
+      "2026Q2",
+      11.59
+     ],
+     [
+      "2026Q3",
+      12.46
+     ]
+    ],
+    "eps_q_yoy": 25.9,
+    "gross_margin": 97.7,
+    "op_margin": 59.9,
+    "foreign": 845,
+    "trust": 55,
+    "dealer": 48,
+    "inst": 948,
+    "foreign_5d": 1031,
+    "trust_5d": 189,
+    "foreign_streak": 4,
+    "trust_streak": 1,
+    "margin": 1333.0,
+    "margin_chg": -13.0,
+    "short": 6.0,
+    "short_chg": 0.0,
+    "bias20": 4.5,
+    "ret_5d": 7.3,
+    "ret_20d": 1.6
+   },
+   "fund_score": 73.5,
+   "flow_score": 86.7,
+   "tags": [
+    "10月營收 YoY +19%",
+    "單季 EPS YoY +26%",
+    "本益比 17.0",
+    "殖利率 4.6%",
+    "外資 +845 張",
+    "投信 +55 張",
+    "外資連買 4 天",
+    "融資 -13 張"
+   ],
+   "warnings": [],
+   "score": 80.8,
    "signal": "法人買",
    "buy": 78,
    "buy_label": "可考慮買進",
@@ -3106,6 +3051,102 @@
     {
      "pos": true,
      "text": "股價離月線不遠，位階不高"
+    }
+   ],
+   "rank": 9
+  },
+  {
+   "code": "2301",
+   "name": "光寶科",
+   "market": "上市",
+   "close": 195.5,
+   "pct": -1.51,
+   "fund": {
+    "pe": 19.99,
+    "dy": 2.56,
+    "pb": 4.55,
+    "rev_ym": "2026-10",
+    "rev_yoy": 32.0100403558428,
+    "rev_mom": 6.486906479553088,
+    "eps_period": "2026Q3",
+    "eps_ytd": 8.08,
+    "eps_q": [
+     [
+      "2024Q4",
+      1.33
+     ],
+     [
+      "2025Q1",
+      1.51
+     ],
+     [
+      "2025Q2",
+      1.39
+     ],
+     [
+      "2025Q3",
+      2.05
+     ],
+     [
+      "2025Q4",
+      1.7
+     ],
+     [
+      "2026Q1",
+      1.66
+     ],
+     [
+      "2026Q2",
+      3.14
+     ],
+     [
+      "2026Q3",
+      3.27
+     ]
+    ],
+    "eps_q_yoy": 59.5,
+    "gross_margin": 25.2,
+    "op_margin": 13.7,
+    "foreign": 1243,
+    "trust": 3315,
+    "dealer": 127,
+    "inst": 4685,
+    "foreign_5d": -10784,
+    "trust_5d": 13378,
+    "foreign_streak": 1,
+    "trust_streak": 5,
+    "margin": 9122.0,
+    "margin_chg": -12.0,
+    "short": 80.0,
+    "short_chg": 50.0,
+    "bias20": 0.4,
+    "ret_5d": 13.5,
+    "ret_20d": -13.6
+   },
+   "fund_score": 84.5,
+   "flow_score": 76.7,
+   "tags": [
+    "10月營收 YoY +32%",
+    "單季 EPS YoY +60%",
+    "本益比 20.0",
+    "外資 +1,243 張",
+    "投信 +3,315 張",
+    "投信連買 5 天",
+    "融資 -12 張"
+   ],
+   "warnings": [],
+   "score": 80.2,
+   "signal": "法人買",
+   "buy": 81,
+   "buy_label": "可考慮買進",
+   "buy_why": [
+    {
+     "pos": true,
+     "text": "基本面強"
+    },
+    {
+     "pos": true,
+     "text": "法人站在買方"
     }
    ],
    "rank": 10
